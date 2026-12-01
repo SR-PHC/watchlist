@@ -1,15 +1,15 @@
 {
- "updated": "2026-11-30T17:01:40+08:00",
- "data_date": "2026-11-30",
+ "updated": "2026-12-01T17:01:42+08:00",
+ "data_date": "2026-12-01",
  "criteria": {
   "neckline_confirmed": "neckline_track.active entry_date == neckline_candidates.updated",
   "resonance": "pool_resonance.level >= 3（三池共振）, resonance_date <= 3 trading days, first_entry_date <= 10 trading days, current >= MA20, first-entry drawdown >= -8%",
   "trend_45_65": "big_holder_trend.stat_bucket_60d == \"45-65\", 0% <= week_chg_pct <= 10%, pullback_from_60d_high_pct >= -15%, vol_20d_avg >= 1000"
  },
  "summary": {
-  "total": 6,
-  "neckline_confirmed": 5,
-  "resonance": 0,
+  "total": 4,
+  "neckline_confirmed": 2,
+  "resonance": 1,
   "trend_45_65": 1,
   "excluded": {
    "resonance": 0,
@@ -18,9 +18,9 @@
  },
  "rows": [
   {
-   "stock_id": "2618",
-   "name": "長榮航",
-   "industry": "航運業",
+   "stock_id": "2103",
+   "name": "台橡",
+   "industry": "橡膠工業",
    "reasons": [
     "neckline_confirmed"
    ],
@@ -28,157 +28,113 @@
     "頸線當日進場"
    ],
    "status": "今日進場",
-   "current_price": 49.95,
-   "signal_date": "2026-11-30",
-   "volume": 111592.0,
-   "vol_20d_avg": 41757.65,
+   "current_price": 20.8,
+   "signal_date": "2026-12-01",
+   "volume": 3038.0,
+   "vol_20d_avg": 5060.25,
+   "sources": [
+    {
+     "stock_id": "2103",
+     "name": "台橡",
+     "industry": "橡膠工業",
+     "entry_date": "2026-12-01",
+     "expire_date": "2026-12-15",
+     "days_remaining": 11,
+     "entry_price": 20.8,
+     "current_price": 20.8,
+     "pnl_pct": 0.0,
+     "entry_type_label": "急殺型",
+     "early_type_label": "盤中過前高",
+     "neckline_price": 20.3,
+     "pinned": false
+    }
+   ]
+  },
+  {
+   "stock_id": "2332",
+   "name": "友訊",
+   "industry": "通信網路業",
+   "reasons": [
+    "neckline_confirmed"
+   ],
+   "reason_labels": [
+    "頸線當日進場"
+   ],
+   "status": "今日進場",
+   "current_price": 17.0,
+   "signal_date": "2026-12-01",
+   "volume": 5464.0,
+   "vol_20d_avg": 6073.15,
+   "sources": [
+    {
+     "stock_id": "2332",
+     "name": "友訊",
+     "industry": "通信網路業",
+     "entry_date": "2026-12-01",
+     "expire_date": "2026-12-15",
+     "days_remaining": 11,
+     "entry_price": 16.95,
+     "current_price": 17.0,
+     "pnl_pct": 0.29,
+     "entry_type_label": "緩降型",
+     "early_type_label": "盤中過前高",
+     "neckline_price": 15.6,
+     "pinned": false
+    }
+   ]
+  },
+  {
+   "stock_id": "2618",
+   "name": "長榮航",
+   "industry": "航運",
+   "reasons": [
+    "resonance"
+   ],
+   "reason_labels": [
+    "三池共振"
+   ],
+   "status": "三池共振",
+   "current_price": 47.9,
+   "signal_date": "2026-12-01",
+   "volume": 60385.0,
+   "vol_20d_avg": 43077.25,
    "sources": [
     {
      "stock_id": "2618",
      "name": "長榮航",
-     "industry": "航運業",
-     "entry_date": "2026-11-30",
-     "expire_date": "2026-12-14",
-     "days_remaining": 11,
-     "entry_price": 49.95,
-     "current_price": 49.95,
-     "pnl_pct": 0.0,
-     "entry_type_label": "急殺型",
-     "early_type_label": "跳空開高",
-     "neckline_price": 45.65,
-     "pinned": false
-    }
-   ]
-  },
-  {
-   "stock_id": "3287",
-   "name": "廣寰科",
-   "industry": "電腦及週邊設備業",
-   "reasons": [
-    "neckline_confirmed"
-   ],
-   "reason_labels": [
-    "頸線當日進場"
-   ],
-   "status": "今日進場",
-   "current_price": 42.45,
-   "signal_date": "2026-11-30",
-   "volume": 282.0,
-   "vol_20d_avg": 2853.0,
-   "sources": [
-    {
-     "stock_id": "3287",
-     "name": "廣寰科",
-     "industry": "電腦及週邊設備業",
-     "entry_date": "2026-11-30",
-     "expire_date": "2026-12-14",
-     "days_remaining": 11,
-     "entry_price": 42.45,
-     "current_price": 42.45,
-     "pnl_pct": 0.0,
-     "entry_type_label": "急殺型",
-     "early_type_label": "盤中過前高",
-     "neckline_price": 39.45,
-     "pinned": false
-    }
-   ]
-  },
-  {
-   "stock_id": "6148",
-   "name": "驊宏資",
-   "industry": "資訊服務業",
-   "reasons": [
-    "neckline_confirmed"
-   ],
-   "reason_labels": [
-    "頸線當日進場"
-   ],
-   "status": "今日進場",
-   "current_price": 47.65,
-   "signal_date": "2026-11-30",
-   "volume": 12322.0,
-   "vol_20d_avg": 24793.8,
-   "sources": [
-    {
-     "stock_id": "6148",
-     "name": "驊宏資",
-     "industry": "資訊服務業",
-     "entry_date": "2026-11-30",
-     "expire_date": "2026-12-14",
-     "days_remaining": 11,
-     "entry_price": 48.45,
-     "current_price": 47.65,
-     "pnl_pct": -1.65,
-     "entry_type_label": "緩降型",
-     "early_type_label": "盤中過前高",
-     "neckline_price": 43.97,
-     "pinned": false
-    }
-   ]
-  },
-  {
-   "stock_id": "6756",
-   "name": "威鋒電子",
-   "industry": "半導體業",
-   "reasons": [
-    "neckline_confirmed"
-   ],
-   "reason_labels": [
-    "頸線當日進場"
-   ],
-   "status": "今日進場",
-   "current_price": 88.5,
-   "signal_date": "2026-11-30",
-   "volume": 466.0,
-   "vol_20d_avg": 1164.55,
-   "sources": [
-    {
-     "stock_id": "6756",
-     "name": "威鋒電子",
-     "industry": "半導體業",
-     "entry_date": "2026-11-30",
-     "expire_date": "2026-12-14",
-     "days_remaining": 11,
-     "entry_price": 88.5,
-     "current_price": 88.5,
-     "pnl_pct": 0.0,
-     "entry_type_label": "急殺型",
-     "early_type_label": null,
-     "neckline_price": 84.17,
-     "pinned": false
-    }
-   ]
-  },
-  {
-   "stock_id": "7765",
-   "name": "中華資安",
-   "industry": "數位雲端",
-   "reasons": [
-    "neckline_confirmed"
-   ],
-   "reason_labels": [
-    "頸線當日進場"
-   ],
-   "status": "今日進場",
-   "current_price": 308.0,
-   "signal_date": "2026-11-30",
-   "volume": 3256.0,
-   "vol_20d_avg": 2447.85,
-   "sources": [
-    {
-     "stock_id": "7765",
-     "name": "中華資安",
-     "industry": "數位雲端",
-     "entry_date": "2026-11-30",
-     "expire_date": "2026-12-14",
-     "days_remaining": 11,
-     "entry_price": 307.0,
-     "current_price": 308.0,
-     "pnl_pct": 0.33,
-     "entry_type_label": "緩降型",
-     "early_type_label": "盤中過前高",
-     "neckline_price": 289.5,
-     "pinned": false
+     "industry": "航運",
+     "level": 3,
+     "pools": {
+      "趨勢": {
+       "entry_date": "2026-12-01",
+       "entry_price": 47.9,
+       "current_price": 47.9,
+       "pnl_pct": 0.0,
+       "expire_date": "2026-12-15",
+       "days_remaining": 14
+      },
+      "突破": {
+       "entry_date": "2026-11-24",
+       "entry_price": 48.6,
+       "current_price": 47.9,
+       "pnl_pct": -1.44,
+       "expire_date": "2026-12-08",
+       "days_remaining": 6
+      },
+      "頸線": {
+       "entry_date": "2026-11-30",
+       "entry_price": 49.95,
+       "current_price": 47.9,
+       "pnl_pct": -4.1,
+       "expire_date": "2026-12-14",
+       "days_remaining": 10
+      }
+     },
+     "current_price": 47.9,
+     "resonance_date": "2026-12-01",
+     "first_entry_date": "2026-11-24",
+     "pool_names": "趨勢 / 突破 / 頸線",
+     "workbench_filter": "新鮮共振且結構未破"
     }
    ]
   },
@@ -193,9 +149,9 @@
     "趨勢大戶45-65"
    ],
    "status": "趨勢45-65",
-   "current_price": 58.3,
-   "signal_date": "2026-11-30",
-   "volume": 18065.0,
+   "current_price": 59.1,
+   "signal_date": "2026-12-01",
+   "volume": 15984.0,
    "vol_20d_avg": 20607.0,
    "sources": [
     {
@@ -234,12 +190,12 @@
       "big_holder_trend"
      ],
      "price_date": "2026-11-27",
-     "close": 58.3,
+     "close": 59.1,
      "entry_date": "2026-11-27",
      "entry_close": 54.1,
-     "latest_price_date": "2026-11-30",
-     "latest_close": 58.3,
-     "since_entry_pct": 7.76,
+     "latest_price_date": "2026-12-01",
+     "latest_close": 59.1,
+     "since_entry_pct": 9.24,
      "ema20": 51.33,
      "ema60": 46.77,
      "ema120": 43.62,
@@ -266,12 +222,12 @@
      "stat_week_0_10_label": "45-65週漲0-10",
      "stat_week_0_10_basis": "60日漲幅45-65%、週漲幅0-10%",
      "pattern_state": "先觀察",
-     "pattern_score": 41.4,
+     "pattern_score": 44.4,
      "pattern_subs": {
       "結構": 27,
       "型態": 8.4,
       "量價": 0,
-      "位置": 2,
+      "位置": 5,
       "籌碼": 4
      },
      "pattern_tags": [
@@ -285,7 +241,7 @@
      "key_level": 59.3,
      "invalidation": null,
      "pattern_confidence": 0.6,
-     "score": 41.4,
+     "score": 44.4,
      "score_model": "pattern_score_only_v1",
      "workbench_filter": "45-65週漲0-10、回落<=15%、量>=1000"
     }
