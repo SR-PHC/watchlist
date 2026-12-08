@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-07T17:01:34+08:00",
- "data_date": "2026-12-07",
+ "updated": "2026-12-08T17:01:38+08:00",
+ "data_date": "2026-12-08",
  "criteria": {
   "neckline_confirmed": "neckline_track.active entry_date == neckline_candidates.updated",
   "resonance": "pool_resonance.level >= 3（三池共振）, resonance_date <= 3 trading days, first_entry_date <= 10 trading days, current >= MA20, first-entry drawdown >= -8%",
   "trend_45_65": "big_holder_trend.stat_bucket_60d == \"45-65\", 0% <= week_chg_pct <= 10%, pullback_from_60d_high_pct >= -15%, vol_20d_avg >= 1000"
  },
  "summary": {
-  "total": 4,
-  "neckline_confirmed": 0,
-  "resonance": 4,
+  "total": 3,
+  "neckline_confirmed": 1,
+  "resonance": 2,
   "trend_45_65": 0,
   "excluded": {
    "resonance": 1,
@@ -18,57 +18,35 @@
  },
  "rows": [
   {
-   "stock_id": "2355",
-   "name": "敬鵬",
-   "industry": "電零",
+   "stock_id": "3491",
+   "name": "昇達科",
+   "industry": "通信網路業",
    "reasons": [
-    "resonance"
+    "neckline_confirmed"
    ],
    "reason_labels": [
-    "三池共振"
+    "頸線當日進場"
    ],
-   "status": "三池共振",
-   "current_price": 67.0,
-   "signal_date": "2026-12-05",
-   "volume": 66587.0,
-   "vol_20d_avg": 56355.3,
+   "status": "今日進場",
+   "current_price": 1615.0,
+   "signal_date": "2026-12-08",
+   "volume": 3501.0,
+   "vol_20d_avg": 2963.35,
    "sources": [
     {
-     "stock_id": "2355",
-     "name": "敬鵬",
-     "industry": "電零",
-     "level": 3,
-     "pools": {
-      "趨勢": {
-       "entry_date": "2026-12-05",
-       "entry_price": 73.6,
-       "current_price": 67.0,
-       "pnl_pct": -8.97,
-       "expire_date": "2026-12-19",
-       "days_remaining": 12
-      },
-      "突破": {
-       "entry_date": "2026-11-30",
-       "entry_price": 65.1,
-       "current_price": 67.0,
-       "pnl_pct": 2.92,
-       "expire_date": "2026-12-14",
-       "days_remaining": 6
-      },
-      "頸線": {
-       "entry_date": "2026-11-23",
-       "entry_price": 53.6,
-       "current_price": 67.0,
-       "pnl_pct": 25.0,
-       "expire_date": "2026-12-07",
-       "days_remaining": 1
-      }
-     },
-     "current_price": 67.0,
-     "resonance_date": "2026-12-05",
-     "first_entry_date": "2026-11-23",
-     "pool_names": "趨勢 / 突破 / 頸線",
-     "workbench_filter": "新鮮共振且結構未破"
+     "stock_id": "3491",
+     "name": "昇達科",
+     "industry": "通信網路業",
+     "entry_date": "2026-12-08",
+     "expire_date": "2026-12-22",
+     "days_remaining": 11,
+     "entry_price": 1565.0,
+     "current_price": 1615.0,
+     "pnl_pct": 3.19,
+     "entry_type_label": "緩降型",
+     "early_type_label": "盤中過前高",
+     "neckline_price": 1470.0,
+     "pinned": false
     }
    ]
   },
@@ -83,10 +61,10 @@
     "三池共振"
    ],
    "status": "三池共振",
-   "current_price": 61.4,
+   "current_price": 62.2,
    "signal_date": "2026-12-05",
-   "volume": 3786.0,
-   "vol_20d_avg": 4025.55,
+   "volume": 2227.0,
+   "vol_20d_avg": 4053.9,
    "sources": [
     {
      "stock_id": "2453",
@@ -97,86 +75,31 @@
       "趨勢": {
        "entry_date": "2026-12-05",
        "entry_price": 65.5,
-       "current_price": 61.4,
-       "pnl_pct": -6.26,
+       "current_price": 62.2,
+       "pnl_pct": -5.04,
        "expire_date": "2026-12-19",
-       "days_remaining": 12
+       "days_remaining": 11
       },
       "突破": {
        "entry_date": "2026-12-03",
        "entry_price": 65.7,
-       "current_price": 61.4,
-       "pnl_pct": -6.54,
+       "current_price": 62.2,
+       "pnl_pct": -5.33,
        "expire_date": "2026-12-17",
-       "days_remaining": 9
+       "days_remaining": 8
       },
       "頸線": {
        "entry_date": "2026-11-24",
        "entry_price": 57.6,
-       "current_price": 61.4,
-       "pnl_pct": 6.6,
+       "current_price": 62.2,
+       "pnl_pct": 7.99,
        "expire_date": "2026-12-08",
-       "days_remaining": 2
-      }
-     },
-     "current_price": 61.4,
-     "resonance_date": "2026-12-05",
-     "first_entry_date": "2026-11-24",
-     "pool_names": "趨勢 / 突破 / 頸線",
-     "workbench_filter": "新鮮共振且結構未破"
-    }
-   ]
-  },
-  {
-   "stock_id": "3105",
-   "name": "穩懋",
-   "industry": "櫃半導",
-   "reasons": [
-    "resonance"
-   ],
-   "reason_labels": [
-    "三池共振"
-   ],
-   "status": "三池共振",
-   "current_price": 526.0,
-   "signal_date": "2026-12-05",
-   "volume": 23356.0,
-   "vol_20d_avg": 32307.05,
-   "sources": [
-    {
-     "stock_id": "3105",
-     "name": "穩懋",
-     "industry": "櫃半導",
-     "level": 3,
-     "pools": {
-      "趨勢": {
-       "entry_date": "2026-12-05",
-       "entry_price": 584.0,
-       "current_price": 526.0,
-       "pnl_pct": -9.93,
-       "expire_date": "2026-12-19",
-       "days_remaining": 12
-      },
-      "突破": {
-       "entry_date": "2026-12-03",
-       "entry_price": 612.0,
-       "current_price": 526.0,
-       "pnl_pct": -14.05,
-       "expire_date": "2026-12-17",
-       "days_remaining": 9
-      },
-      "頸線": {
-       "entry_date": "2026-11-23",
-       "entry_price": 408.5,
-       "current_price": 526.0,
-       "pnl_pct": 28.76,
-       "expire_date": "2026-12-07",
        "days_remaining": 1
       }
      },
-     "current_price": 526.0,
+     "current_price": 62.2,
      "resonance_date": "2026-12-05",
-     "first_entry_date": "2026-11-23",
+     "first_entry_date": "2026-11-24",
      "pool_names": "趨勢 / 突破 / 頸線",
      "workbench_filter": "新鮮共振且結構未破"
     }
@@ -193,10 +116,10 @@
     "三池共振"
    ],
    "status": "三池共振",
-   "current_price": 384.5,
+   "current_price": 366.0,
    "signal_date": "2026-12-05",
-   "volume": 21769.0,
-   "vol_20d_avg": 4342.1,
+   "volume": 6553.0,
+   "vol_20d_avg": 4655.15,
    "sources": [
     {
      "stock_id": "7765",
@@ -207,29 +130,29 @@
       "趨勢": {
        "entry_date": "2026-12-05",
        "entry_price": 405.5,
-       "current_price": 384.5,
-       "pnl_pct": -5.18,
+       "current_price": 366.0,
+       "pnl_pct": -9.74,
        "expire_date": "2026-12-19",
-       "days_remaining": 12
+       "days_remaining": 11
       },
       "突破": {
        "entry_date": "2026-12-01",
        "entry_price": 338.0,
-       "current_price": 384.5,
-       "pnl_pct": 13.76,
+       "current_price": 366.0,
+       "pnl_pct": 8.28,
        "expire_date": "2026-12-15",
-       "days_remaining": 7
+       "days_remaining": 6
       },
       "頸線": {
        "entry_date": "2026-11-30",
        "entry_price": 307.0,
-       "current_price": 384.5,
-       "pnl_pct": 25.24,
+       "current_price": 366.0,
+       "pnl_pct": 19.22,
        "expire_date": "2026-12-14",
-       "days_remaining": 6
+       "days_remaining": 5
       }
      },
-     "current_price": 384.5,
+     "current_price": 366.0,
      "resonance_date": "2026-12-05",
      "first_entry_date": "2026-11-30",
      "pool_names": "趨勢 / 突破 / 頸線",

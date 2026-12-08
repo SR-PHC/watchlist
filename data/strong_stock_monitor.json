@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07T16:47:46+08:00",
- "data_date": "2026-12-07",
+ "updated": "2026-12-08T16:47:43+08:00",
+ "data_date": "2026-12-08",
  "strategy_id": "strong_stock_monitor_v1",
  "criteria": {
   "leader": "close >= 90% of 60d high, close near 20d high, close >= MA20 >= MA60, MA20 5d slope positive, 20d return >= 8%, relative 20d >= 3%, vol20 >= 1000, 0.8 <= vol_ratio <= 4",
@@ -10,38 +10,38 @@
   "benchmark": "TAIEX"
  },
  "summary": {
-  "total": 13,
-  "leader": 3,
-  "watch": 10,
-  "latest": 7,
-  "latest_leader": 2,
-  "latest_watch": 5,
-  "strong_themes": 1,
+  "total": 21,
+  "leader": 14,
+  "watch": 7,
+  "latest": 13,
+  "latest_leader": 9,
+  "latest_watch": 4,
+  "strong_themes": 2,
   "excluded": {
-   "non_common_stock": 7,
-   "condition_not_met": 1998
+   "non_common_stock": 8,
+   "condition_not_met": 1994
   }
  },
  "rows": [
   {
-   "stock_id": "4174",
-   "name": "浩鼎",
-   "industry": "生技醫療業",
+   "stock_id": "6140",
+   "name": "訊達",
+   "industry": "資訊服務業",
    "market": "TPEX",
    "tier": "leader",
-   "date": "2026-12-07",
-   "close": 86.1,
-   "ret_5d_pct": 31.45,
-   "ret_20d_pct": 77.34,
-   "relative_5d_pct": 36.88,
-   "relative_20d_pct": 84.0,
-   "ma20": 67.88,
-   "ma60": 50.62,
-   "ma20_slope_5d_pct": 11.17,
-   "high20": 86.1,
-   "high60": 86.1,
-   "vol20": 1918.0,
-   "vol_ratio": 2.16,
+   "date": "2026-12-08",
+   "close": 41.5,
+   "ret_5d_pct": 19.25,
+   "ret_20d_pct": 73.64,
+   "relative_5d_pct": 25.42,
+   "relative_20d_pct": 82.39,
+   "ma20": 32.69,
+   "ma60": 24.85,
+   "ma20_slope_5d_pct": 13.35,
+   "high20": 43.2,
+   "high60": 43.2,
+   "vol20": 8752.0,
+   "vol_ratio": 2.12,
    "reasons": [
     "接近60日高",
     "20日高附近",
@@ -53,16 +53,16 @@
    ],
    "themes": [
     {
-     "id": "biotech_medical",
-     "label": "生技醫療",
+     "id": "cloud_software",
+     "label": "雲端軟體",
      "category": ""
     }
    ],
-   "first_seen_date": "2026-12-04",
-   "days_since_first_seen": 1,
+   "first_seen_date": "2026-12-08",
+   "days_since_first_seen": 0,
    "latest_entered": true,
-   "previous_tier": "leader",
-   "tier_changed": false
+   "previous_tier": "watch",
+   "tier_changed": true
   },
   {
    "stock_id": "6690",
@@ -70,19 +70,19 @@
    "industry": "資訊服務業",
    "market": "TPEX",
    "tier": "leader",
-   "date": "2026-12-07",
-   "close": 302.5,
-   "ret_5d_pct": 46.14,
-   "ret_20d_pct": 62.63,
-   "relative_5d_pct": 51.57,
-   "relative_20d_pct": 69.3,
-   "ma20": 212.95,
-   "ma60": 191.33,
-   "ma20_slope_5d_pct": 9.43,
+   "date": "2026-12-08",
+   "close": 295.0,
+   "ret_5d_pct": 29.67,
+   "ret_20d_pct": 56.91,
+   "relative_5d_pct": 35.84,
+   "relative_20d_pct": 65.66,
+   "ma20": 218.3,
+   "ma60": 193.55,
+   "ma20_slope_5d_pct": 11.12,
    "high20": 308.5,
    "high60": 308.5,
-   "vol20": 2101.0,
-   "vol_ratio": 3.72,
+   "vol20": 2324.0,
+   "vol_ratio": 2.11,
    "reasons": [
     "接近60日高",
     "20日高附近",
@@ -100,10 +100,51 @@
     }
    ],
    "first_seen_date": "2026-12-01",
-   "days_since_first_seen": 4,
+   "days_since_first_seen": 5,
    "latest_entered": false,
-   "previous_tier": "watch",
-   "tier_changed": true
+   "previous_tier": "leader",
+   "tier_changed": false
+  },
+  {
+   "stock_id": "4174",
+   "name": "浩鼎",
+   "industry": "生技醫療業",
+   "market": "TPEX",
+   "tier": "leader",
+   "date": "2026-12-08",
+   "close": 82.4,
+   "ret_5d_pct": 14.44,
+   "ret_20d_pct": 54.31,
+   "relative_5d_pct": 20.61,
+   "relative_20d_pct": 63.05,
+   "ma20": 69.33,
+   "ma60": 51.58,
+   "ma20_slope_5d_pct": 11.28,
+   "high20": 89.0,
+   "high60": 89.0,
+   "vol20": 1998.0,
+   "vol_ratio": 1.25,
+   "reasons": [
+    "接近60日高",
+    "20日高附近",
+    "MA20在MA60上方且上彎",
+    "20日均量足夠",
+    "量能未萎縮",
+    "20日漲幅達標",
+    "20日相對大盤強"
+   ],
+   "themes": [
+    {
+     "id": "biotech_medical",
+     "label": "生技醫療",
+     "category": ""
+    }
+   ],
+   "first_seen_date": "2026-12-04",
+   "days_since_first_seen": 2,
+   "latest_entered": true,
+   "previous_tier": "leader",
+   "tier_changed": false
   },
   {
    "stock_id": "8099",
@@ -111,19 +152,19 @@
    "industry": "資訊服務業",
    "market": "TPEX",
    "tier": "leader",
-   "date": "2026-12-07",
-   "close": 206.0,
-   "ret_5d_pct": 27.95,
-   "ret_20d_pct": 46.62,
-   "relative_5d_pct": 33.38,
-   "relative_20d_pct": 53.28,
-   "ma20": 164.85,
-   "ma60": 106.24,
-   "ma20_slope_5d_pct": 7.52,
+   "date": "2026-12-08",
+   "close": 200.5,
+   "ret_5d_pct": 13.28,
+   "ret_20d_pct": 46.35,
+   "relative_5d_pct": 19.45,
+   "relative_20d_pct": 55.1,
+   "ma20": 168.03,
+   "ma60": 108.61,
+   "ma20_slope_5d_pct": 8.09,
    "high20": 211.5,
    "high60": 211.5,
-   "vol20": 3734.0,
-   "vol_ratio": 1.73,
+   "vol20": 3992.0,
+   "vol_ratio": 1.44,
    "reasons": [
     "接近60日高",
     "20日高附近",
@@ -141,6 +182,175 @@
     }
    ],
    "first_seen_date": "2026-12-07",
+   "days_since_first_seen": 1,
+   "latest_entered": true,
+   "previous_tier": "leader",
+   "tier_changed": false
+  },
+  {
+   "stock_id": "8415",
+   "name": "大國鋼",
+   "industry": "鋼鐵工業",
+   "market": "TPEX",
+   "tier": "leader",
+   "date": "2026-12-08",
+   "close": 50.6,
+   "ret_5d_pct": 11.95,
+   "ret_20d_pct": 36.2,
+   "relative_5d_pct": 18.12,
+   "relative_20d_pct": 44.95,
+   "ma20": 43.1,
+   "ma60": 38.32,
+   "ma20_slope_5d_pct": 8.13,
+   "high20": 51.3,
+   "high60": 51.3,
+   "vol20": 4668.0,
+   "vol_ratio": 0.88,
+   "reasons": [
+    "接近60日高",
+    "20日高附近",
+    "MA20在MA60上方且上彎",
+    "20日均量足夠",
+    "量能未萎縮",
+    "20日漲幅達標",
+    "20日相對大盤強"
+   ],
+   "themes": [
+    {
+     "id": "steel_materials",
+     "label": "鋼鐵材料",
+     "category": ""
+    }
+   ],
+   "first_seen_date": "2026-11-17",
+   "days_since_first_seen": 15,
+   "latest_entered": false,
+   "previous_tier": "watch",
+   "tier_changed": true
+  },
+  {
+   "stock_id": "1477",
+   "name": "聚陽",
+   "industry": "紡織纖維",
+   "market": "TWSE",
+   "tier": "leader",
+   "date": "2026-12-08",
+   "close": 274.0,
+   "ret_5d_pct": 12.53,
+   "ret_20d_pct": 27.15,
+   "relative_5d_pct": 18.7,
+   "relative_20d_pct": 35.89,
+   "ma20": 234.15,
+   "ma60": 212.45,
+   "ma20_slope_5d_pct": 5.17,
+   "high20": 274.0,
+   "high60": 274.0,
+   "vol20": 2873.0,
+   "vol_ratio": 1.39,
+   "reasons": [
+    "接近60日高",
+    "20日高附近",
+    "MA20在MA60上方且上彎",
+    "20日均量足夠",
+    "量能未萎縮",
+    "20日漲幅達標",
+    "20日相對大盤強"
+   ],
+   "themes": [
+    {
+     "id": "textile_apparel",
+     "label": "紡織成衣",
+     "category": ""
+    }
+   ],
+   "first_seen_date": "2026-11-13",
+   "days_since_first_seen": 17,
+   "latest_entered": false,
+   "previous_tier": "watch",
+   "tier_changed": true
+  },
+  {
+   "stock_id": "1808",
+   "name": "潤隆",
+   "industry": "建材營造",
+   "market": "TWSE",
+   "tier": "leader",
+   "date": "2026-12-08",
+   "close": 43.65,
+   "ret_5d_pct": 4.3,
+   "ret_20d_pct": 21.42,
+   "relative_5d_pct": 10.47,
+   "relative_20d_pct": 30.16,
+   "ma20": 36.66,
+   "ma60": 34.98,
+   "ma20_slope_5d_pct": 4.95,
+   "high20": 46.35,
+   "high60": 46.35,
+   "vol20": 2185.0,
+   "vol_ratio": 2.01,
+   "reasons": [
+    "接近60日高",
+    "20日高附近",
+    "MA20在MA60上方且上彎",
+    "20日均量足夠",
+    "量能未萎縮",
+    "20日漲幅達標",
+    "20日相對大盤強"
+   ],
+   "themes": [
+    {
+     "id": "construction_real_estate",
+     "label": "營建資產",
+     "category": ""
+    }
+   ],
+   "first_seen_date": "2026-12-08",
+   "days_since_first_seen": 0,
+   "latest_entered": true,
+   "previous_tier": "leader",
+   "tier_changed": false
+  },
+  {
+   "stock_id": "3661",
+   "name": "世芯-KY",
+   "industry": "半導體業",
+   "market": "TWSE",
+   "tier": "leader",
+   "date": "2026-12-08",
+   "close": 4150.0,
+   "ret_5d_pct": -1.89,
+   "ret_20d_pct": 21.35,
+   "relative_5d_pct": 4.28,
+   "relative_20d_pct": 30.09,
+   "ma20": 3828.25,
+   "ma60": 3710.83,
+   "ma20_slope_5d_pct": 7.11,
+   "high20": 4570.0,
+   "high60": 4570.0,
+   "vol20": 4163.0,
+   "vol_ratio": 0.9,
+   "reasons": [
+    "接近60日高",
+    "20日高附近",
+    "MA20在MA60上方且上彎",
+    "20日均量足夠",
+    "量能未萎縮",
+    "20日漲幅達標",
+    "20日相對大盤強"
+   ],
+   "themes": [
+    {
+     "id": "semiconductor_supply_chain",
+     "label": "半導體供應鏈",
+     "category": ""
+    },
+    {
+     "id": "ic_design",
+     "label": "IC設計",
+     "category": ""
+    }
+   ],
+   "first_seen_date": "2026-12-08",
    "days_since_first_seen": 0,
    "latest_entered": true,
    "previous_tier": "leader",
@@ -151,20 +361,20 @@
    "name": "零壹",
    "industry": "資訊服務業",
    "market": "TWSE",
-   "tier": "watch",
-   "date": "2026-12-07",
-   "close": 152.0,
-   "ret_5d_pct": 23.58,
-   "ret_20d_pct": 33.33,
-   "relative_5d_pct": 29.01,
-   "relative_20d_pct": 40.0,
-   "ma20": 125.42,
-   "ma60": 121.0,
-   "ma20_slope_5d_pct": 5.53,
+   "tier": "leader",
+   "date": "2026-12-08",
+   "close": 151.5,
+   "ret_5d_pct": 12.22,
+   "ret_20d_pct": 21.2,
+   "relative_5d_pct": 18.39,
+   "relative_20d_pct": 29.94,
+   "ma20": 126.75,
+   "ma60": 121.67,
+   "ma20_slope_5d_pct": 5.98,
    "high20": 158.0,
    "high60": 158.0,
-   "vol20": 7348.0,
-   "vol_ratio": 4.32,
+   "vol20": 7811.0,
+   "vol_ratio": 1.6,
    "reasons": [
     "接近60日高",
     "20日高附近",
@@ -172,8 +382,7 @@
     "20日均量足夠",
     "量能未萎縮",
     "20日漲幅達標",
-    "20日相對大盤強",
-    "爆量需人工確認"
+    "20日相對大盤強"
    ],
    "themes": [
     {
@@ -183,7 +392,252 @@
     }
    ],
    "first_seen_date": "2026-12-02",
-   "days_since_first_seen": 3,
+   "days_since_first_seen": 4,
+   "latest_entered": false,
+   "previous_tier": "watch",
+   "tier_changed": true
+  },
+  {
+   "stock_id": "6150",
+   "name": "撼訊",
+   "industry": "電腦及週邊設備業",
+   "market": "TPEX",
+   "tier": "leader",
+   "date": "2026-12-08",
+   "close": 83.7,
+   "ret_5d_pct": 4.49,
+   "ret_20d_pct": 19.57,
+   "relative_5d_pct": 10.66,
+   "relative_20d_pct": 28.32,
+   "ma20": 75.05,
+   "ma60": 68.97,
+   "ma20_slope_5d_pct": 5.17,
+   "high20": 89.4,
+   "high60": 89.4,
+   "vol20": 3239.0,
+   "vol_ratio": 1.62,
+   "reasons": [
+    "接近60日高",
+    "20日高附近",
+    "MA20在MA60上方且上彎",
+    "20日均量足夠",
+    "量能未萎縮",
+    "20日漲幅達標",
+    "20日相對大盤強"
+   ],
+   "themes": [
+    {
+     "id": "computer_peripherals",
+     "label": "電腦週邊",
+     "category": ""
+    }
+   ],
+   "first_seen_date": "2026-12-08",
+   "days_since_first_seen": 0,
+   "latest_entered": true,
+   "previous_tier": "leader",
+   "tier_changed": false
+  },
+  {
+   "stock_id": "1476",
+   "name": "儒鴻",
+   "industry": "紡織纖維",
+   "market": "TWSE",
+   "tier": "leader",
+   "date": "2026-12-08",
+   "close": 401.5,
+   "ret_5d_pct": 3.75,
+   "ret_20d_pct": 15.21,
+   "relative_5d_pct": 9.92,
+   "relative_20d_pct": 23.95,
+   "ma20": 375.82,
+   "ma60": 328.4,
+   "ma20_slope_5d_pct": 2.8,
+   "high20": 401.5,
+   "high60": 401.5,
+   "vol20": 2886.0,
+   "vol_ratio": 1.48,
+   "reasons": [
+    "接近60日高",
+    "20日高附近",
+    "MA20在MA60上方且上彎",
+    "20日均量足夠",
+    "量能未萎縮",
+    "20日漲幅達標",
+    "20日相對大盤強"
+   ],
+   "themes": [
+    {
+     "id": "textile_apparel",
+     "label": "紡織成衣",
+     "category": ""
+    }
+   ],
+   "first_seen_date": "2026-12-08",
+   "days_since_first_seen": 0,
+   "latest_entered": true,
+   "previous_tier": "leader",
+   "tier_changed": false
+  },
+  {
+   "stock_id": "2501",
+   "name": "國建",
+   "industry": "建材營造",
+   "market": "TWSE",
+   "tier": "leader",
+   "date": "2026-12-08",
+   "close": 22.35,
+   "ret_5d_pct": 3.95,
+   "ret_20d_pct": 8.76,
+   "relative_5d_pct": 10.12,
+   "relative_20d_pct": 17.5,
+   "ma20": 21.1,
+   "ma60": 20.93,
+   "ma20_slope_5d_pct": 1.3,
+   "high20": 22.45,
+   "high60": 22.85,
+   "vol20": 2093.0,
+   "vol_ratio": 1.47,
+   "reasons": [
+    "接近60日高",
+    "20日高附近",
+    "MA20在MA60上方且上彎",
+    "20日均量足夠",
+    "量能未萎縮",
+    "20日漲幅達標",
+    "20日相對大盤強"
+   ],
+   "themes": [
+    {
+     "id": "construction_real_estate",
+     "label": "營建資產",
+     "category": ""
+    }
+   ],
+   "first_seen_date": "2026-12-08",
+   "days_since_first_seen": 0,
+   "latest_entered": true,
+   "previous_tier": "watch",
+   "tier_changed": true
+  },
+  {
+   "stock_id": "2254",
+   "name": "巨鎧精密-創",
+   "industry": "創新版股票",
+   "market": "TWSE",
+   "tier": "leader",
+   "date": "2026-12-08",
+   "close": 120.0,
+   "ret_5d_pct": 7.14,
+   "ret_20d_pct": 8.11,
+   "relative_5d_pct": 13.31,
+   "relative_20d_pct": 16.85,
+   "ma20": 111.45,
+   "ma60": 98.4,
+   "ma20_slope_5d_pct": 1.2,
+   "high20": 121.0,
+   "high60": 121.0,
+   "vol20": 3165.0,
+   "vol_ratio": 1.24,
+   "reasons": [
+    "接近60日高",
+    "20日高附近",
+    "MA20在MA60上方且上彎",
+    "20日均量足夠",
+    "量能未萎縮",
+    "20日漲幅達標",
+    "20日相對大盤強"
+   ],
+   "themes": [
+    {
+     "id": "innovation_board",
+     "label": "創新板",
+     "category": ""
+    }
+   ],
+   "first_seen_date": "2026-12-08",
+   "days_since_first_seen": 0,
+   "latest_entered": true,
+   "previous_tier": "watch",
+   "tier_changed": true
+  },
+  {
+   "stock_id": "6199",
+   "name": "天品",
+   "industry": "其他",
+   "market": "TPEX",
+   "tier": "leader",
+   "date": "2026-12-08",
+   "close": 181.0,
+   "ret_5d_pct": 3.72,
+   "ret_20d_pct": 8.06,
+   "relative_5d_pct": 9.9,
+   "relative_20d_pct": 16.8,
+   "ma20": 172.7,
+   "ma60": 148.36,
+   "ma20_slope_5d_pct": 1.62,
+   "high20": 181.0,
+   "high60": 181.0,
+   "vol20": 10025.0,
+   "vol_ratio": 1.06,
+   "reasons": [
+    "接近60日高",
+    "20日高附近",
+    "MA20在MA60上方且上彎",
+    "20日均量足夠",
+    "量能未萎縮",
+    "20日漲幅達標",
+    "20日相對大盤強"
+   ],
+   "themes": [
+    {
+     "id": "other_diversified",
+     "label": "其他多元",
+     "category": ""
+    }
+   ],
+   "first_seen_date": "2026-11-11",
+   "days_since_first_seen": 19,
+   "latest_entered": false,
+   "previous_tier": "watch",
+   "tier_changed": true
+  },
+  {
+   "stock_id": "7717",
+   "name": "萊德光電-KY",
+   "industry": "通信網路業",
+   "market": "TPEX",
+   "tier": "watch",
+   "date": "2026-12-08",
+   "close": 695.0,
+   "ret_5d_pct": 3.42,
+   "ret_20d_pct": 77.75,
+   "relative_5d_pct": 9.59,
+   "relative_20d_pct": 86.49,
+   "ma20": 555.83,
+   "ma60": 517.92,
+   "ma20_slope_5d_pct": 16.9,
+   "high20": 739.0,
+   "high60": 739.0,
+   "vol20": 1175.0,
+   "vol_ratio": 0.34,
+   "reasons": [
+    "接近60日高",
+    "20日高附近",
+    "MA20在MA60上方且上彎",
+    "20日均量足夠",
+    "20日漲幅達標",
+    "20日相對大盤強"
+   ],
+   "themes": [
+    {
+     "id": "networking_communication",
+     "label": "通訊網路",
+     "category": ""
+    }
+   ],
+   "first_seen_date": "2026-12-08",
+   "days_since_first_seen": 0,
    "latest_entered": true,
    "previous_tier": "leader",
    "tier_changed": true
@@ -194,19 +648,19 @@
    "industry": "電腦及週邊設備業",
    "market": "TPEX",
    "tier": "watch",
-   "date": "2026-12-07",
-   "close": 35.1,
-   "ret_5d_pct": 33.46,
-   "ret_20d_pct": 29.52,
-   "relative_5d_pct": 38.89,
-   "relative_20d_pct": 36.18,
-   "ma20": 27.24,
-   "ma60": 25.85,
-   "ma20_slope_5d_pct": 6.02,
-   "high20": 35.25,
-   "high60": 35.25,
-   "vol20": 2922.0,
-   "vol_ratio": 8.05,
+   "date": "2026-12-08",
+   "close": 36.4,
+   "ret_5d_pct": 30.47,
+   "ret_20d_pct": 28.85,
+   "relative_5d_pct": 36.64,
+   "relative_20d_pct": 37.59,
+   "ma20": 27.64,
+   "ma60": 26.02,
+   "ma20_slope_5d_pct": 6.61,
+   "high20": 38.5,
+   "high60": 38.5,
+   "vol20": 4564.0,
+   "vol_ratio": 7.78,
    "reasons": [
     "接近60日高",
     "20日高附近",
@@ -225,7 +679,7 @@
     }
    ],
    "first_seen_date": "2026-12-01",
-   "days_since_first_seen": 4,
+   "days_since_first_seen": 5,
    "latest_entered": false,
    "previous_tier": "watch",
    "tier_changed": false
@@ -236,19 +690,19 @@
    "industry": "其他",
    "market": "TWSE",
    "tier": "watch",
-   "date": "2026-12-07",
-   "close": 59.4,
-   "ret_5d_pct": 1.89,
-   "ret_20d_pct": 29.41,
-   "relative_5d_pct": 7.32,
-   "relative_20d_pct": 36.07,
-   "ma20": 55.02,
-   "ma60": 47.22,
-   "ma20_slope_5d_pct": 6.81,
+   "date": "2026-12-08",
+   "close": 60.0,
+   "ret_5d_pct": 1.52,
+   "ret_20d_pct": 25.26,
+   "relative_5d_pct": 7.69,
+   "relative_20d_pct": 34.01,
+   "ma20": 55.62,
+   "ma60": 47.57,
+   "ma20_slope_5d_pct": 6.66,
    "high20": 64.2,
    "high60": 64.2,
-   "vol20": 23065.0,
-   "vol_ratio": 0.48,
+   "vol20": 23352.0,
+   "vol_ratio": 0.58,
    "reasons": [
     "接近60日高",
     "20日高附近",
@@ -265,87 +719,7 @@
     }
    ],
    "first_seen_date": "2026-11-26",
-   "days_since_first_seen": 7,
-   "latest_entered": false,
-   "previous_tier": "watch",
-   "tier_changed": false
-  },
-  {
-   "stock_id": "8415",
-   "name": "大國鋼",
-   "industry": "鋼鐵工業",
-   "market": "TPEX",
-   "tier": "watch",
-   "date": "2026-12-07",
-   "close": 48.2,
-   "ret_5d_pct": 11.96,
-   "ret_20d_pct": 27.51,
-   "relative_5d_pct": 17.39,
-   "relative_20d_pct": 34.18,
-   "ma20": 42.42,
-   "ma60": 38.1,
-   "ma20_slope_5d_pct": 7.66,
-   "high20": 51.3,
-   "high60": 51.3,
-   "vol20": 4490.0,
-   "vol_ratio": 0.73,
-   "reasons": [
-    "接近60日高",
-    "20日高附近",
-    "MA20在MA60上方且上彎",
-    "20日均量足夠",
-    "20日漲幅達標",
-    "20日相對大盤強"
-   ],
-   "themes": [
-    {
-     "id": "steel_materials",
-     "label": "鋼鐵材料",
-     "category": ""
-    }
-   ],
-   "first_seen_date": "2026-11-17",
-   "days_since_first_seen": 14,
-   "latest_entered": false,
-   "previous_tier": "leader",
-   "tier_changed": true
-  },
-  {
-   "stock_id": "1477",
-   "name": "聚陽",
-   "industry": "紡織纖維",
-   "market": "TWSE",
-   "tier": "watch",
-   "date": "2026-12-07",
-   "close": 249.5,
-   "ret_5d_pct": 5.5,
-   "ret_20d_pct": 15.51,
-   "relative_5d_pct": 10.93,
-   "relative_20d_pct": 22.17,
-   "ma20": 231.22,
-   "ma60": 211.18,
-   "ma20_slope_5d_pct": 4.78,
-   "high20": 266.5,
-   "high60": 266.5,
-   "vol20": 2773.0,
-   "vol_ratio": 0.31,
-   "reasons": [
-    "接近60日高",
-    "20日高附近",
-    "MA20在MA60上方且上彎",
-    "20日均量足夠",
-    "20日漲幅達標",
-    "20日相對大盤強"
-   ],
-   "themes": [
-    {
-     "id": "textile_apparel",
-     "label": "紡織成衣",
-     "category": ""
-    }
-   ],
-   "first_seen_date": "2026-11-13",
-   "days_since_first_seen": 16,
+   "days_since_first_seen": 8,
    "latest_entered": false,
    "previous_tier": "watch",
    "tier_changed": false
@@ -356,19 +730,19 @@
    "industry": "建材營造",
    "market": "TWSE",
    "tier": "watch",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "close": 62.6,
-   "ret_5d_pct": -1.88,
-   "ret_20d_pct": 10.8,
-   "relative_5d_pct": 3.55,
-   "relative_20d_pct": 17.46,
-   "ma20": 61.5,
-   "ma60": 61.3,
-   "ma20_slope_5d_pct": 1.98,
+   "ret_5d_pct": 0.16,
+   "ret_20d_pct": 11.59,
+   "relative_5d_pct": 6.33,
+   "relative_20d_pct": 20.33,
+   "ma20": 61.83,
+   "ma60": 61.28,
+   "ma20_slope_5d_pct": 2.3,
    "high20": 64.8,
    "high60": 65.2,
-   "vol20": 1131.0,
-   "vol_ratio": 0.36,
+   "vol20": 1105.0,
+   "vol_ratio": 0.42,
    "reasons": [
     "接近60日高",
     "20日高附近",
@@ -385,87 +759,8 @@
     }
    ],
    "first_seen_date": "2026-12-07",
-   "days_since_first_seen": 0,
+   "days_since_first_seen": 1,
    "latest_entered": true,
-   "previous_tier": null,
-   "tier_changed": false
-  },
-  {
-   "stock_id": "3293",
-   "name": "鈊象",
-   "industry": "文化創意業",
-   "market": "TPEX",
-   "tier": "watch",
-   "date": "2026-12-07",
-   "close": 802.0,
-   "ret_5d_pct": -0.99,
-   "ret_20d_pct": 7.36,
-   "relative_5d_pct": 4.44,
-   "relative_20d_pct": 14.02,
-   "ma20": 788.0,
-   "ma60": 772.18,
-   "ma20_slope_5d_pct": 1.65,
-   "high20": 831.0,
-   "high60": 831.0,
-   "vol20": 1822.0,
-   "vol_ratio": 0.64,
-   "reasons": [
-    "接近60日高",
-    "20日高附近",
-    "MA20在MA60上方且上彎",
-    "20日均量足夠",
-    "20日相對大盤強"
-   ],
-   "themes": [
-    {
-     "id": "cultural_creative",
-     "label": "文創內容",
-     "category": ""
-    }
-   ],
-   "first_seen_date": "2026-12-02",
-   "days_since_first_seen": 3,
-   "latest_entered": true,
-   "previous_tier": "leader",
-   "tier_changed": true
-  },
-  {
-   "stock_id": "6199",
-   "name": "天品",
-   "industry": "其他",
-   "market": "TPEX",
-   "tier": "watch",
-   "date": "2026-12-07",
-   "close": 176.5,
-   "ret_5d_pct": 1.44,
-   "ret_20d_pct": 6.97,
-   "relative_5d_pct": 6.87,
-   "relative_20d_pct": 13.63,
-   "ma20": 172.03,
-   "ma60": 146.95,
-   "ma20_slope_5d_pct": 1.52,
-   "high20": 177.0,
-   "high60": 177.0,
-   "vol20": 9984.0,
-   "vol_ratio": 0.92,
-   "reasons": [
-    "接近60日高",
-    "20日高附近",
-    "MA20在MA60上方且上彎",
-    "20日均量足夠",
-    "量能未萎縮",
-    "20日相對大盤強"
-   ],
-   "themes": [
-    {
-     "id": "other_diversified",
-     "label": "其他多元",
-     "category": ""
-    }
-   ],
-   "first_seen_date": "2026-11-10",
-   "days_since_first_seen": 19,
-   "latest_entered": false,
    "previous_tier": "watch",
    "tier_changed": false
   },
@@ -475,19 +770,19 @@
    "industry": "建材營造",
    "market": "TWSE",
    "tier": "watch",
-   "date": "2026-12-07",
-   "close": 97.7,
-   "ret_5d_pct": 3.39,
-   "ret_20d_pct": 6.31,
-   "relative_5d_pct": 8.82,
-   "relative_20d_pct": 12.97,
-   "ma20": 93.86,
-   "ma60": 92.86,
-   "ma20_slope_5d_pct": 1.31,
-   "high20": 98.6,
-   "high60": 98.6,
-   "vol20": 1518.0,
-   "vol_ratio": 1.17,
+   "date": "2026-12-08",
+   "close": 99.1,
+   "ret_5d_pct": 4.54,
+   "ret_20d_pct": 5.99,
+   "relative_5d_pct": 10.71,
+   "relative_20d_pct": 14.73,
+   "ma20": 94.14,
+   "ma60": 92.94,
+   "ma20_slope_5d_pct": 1.37,
+   "high20": 100.5,
+   "high60": 100.5,
+   "vol20": 1579.0,
+   "vol_ratio": 1.73,
    "reasons": [
     "接近60日高",
     "20日高附近",
@@ -504,30 +799,30 @@
     }
    ],
    "first_seen_date": "2026-12-04",
-   "days_since_first_seen": 1,
+   "days_since_first_seen": 2,
    "latest_entered": true,
    "previous_tier": "watch",
    "tier_changed": false
   },
   {
-   "stock_id": "2603",
-   "name": "長榮",
-   "industry": "航運業",
-   "market": "TWSE",
+   "stock_id": "3293",
+   "name": "鈊象",
+   "industry": "文化創意業",
+   "market": "TPEX",
    "tier": "watch",
-   "date": "2026-12-07",
-   "close": 260.0,
-   "ret_5d_pct": 2.16,
-   "ret_20d_pct": 5.91,
-   "relative_5d_pct": 7.59,
-   "relative_20d_pct": 12.57,
-   "ma20": 254.03,
-   "ma60": 250.41,
-   "ma20_slope_5d_pct": 0.41,
-   "high20": 271.0,
-   "high60": 274.5,
-   "vol20": 19640.0,
-   "vol_ratio": 0.39,
+   "date": "2026-12-08",
+   "close": 817.0,
+   "ret_5d_pct": -0.12,
+   "ret_20d_pct": 5.97,
+   "relative_5d_pct": 6.05,
+   "relative_20d_pct": 14.71,
+   "ma20": 790.3,
+   "ma60": 774.0,
+   "ma20_slope_5d_pct": 1.68,
+   "high20": 831.0,
+   "high60": 831.0,
+   "vol20": 1813.0,
+   "vol_ratio": 0.67,
    "reasons": [
     "接近60日高",
     "20日高附近",
@@ -537,38 +832,450 @@
    ],
    "themes": [
     {
-     "id": "shipping_transport",
-     "label": "航運運輸",
+     "id": "cultural_creative",
+     "label": "文創內容",
      "category": ""
     }
    ],
-   "first_seen_date": "2026-12-07",
+   "first_seen_date": "2026-12-02",
+   "days_since_first_seen": 4,
+   "latest_entered": false,
+   "previous_tier": "watch",
+   "tier_changed": false
+  },
+  {
+   "stock_id": "5521",
+   "name": "工信",
+   "industry": "建材營造",
+   "market": "TWSE",
+   "tier": "watch",
+   "date": "2026-12-08",
+   "close": 11.75,
+   "ret_5d_pct": 3.52,
+   "ret_20d_pct": 5.38,
+   "relative_5d_pct": 9.69,
+   "relative_20d_pct": 14.13,
+   "ma20": 11.21,
+   "ma60": 11.02,
+   "ma20_slope_5d_pct": 1.08,
+   "high20": 11.9,
+   "high60": 11.9,
+   "vol20": 2339.0,
+   "vol_ratio": 0.88,
+   "reasons": [
+    "接近60日高",
+    "20日高附近",
+    "MA20在MA60上方且上彎",
+    "20日均量足夠",
+    "量能未萎縮",
+    "20日相對大盤強"
+   ],
+   "themes": [
+    {
+     "id": "construction_real_estate",
+     "label": "營建資產",
+     "category": ""
+    }
+   ],
+   "first_seen_date": "2026-12-08",
    "days_since_first_seen": 0,
    "latest_entered": true,
-   "previous_tier": null,
+   "previous_tier": "watch",
    "tier_changed": false
   }
  ],
  "latest_rows": [
+  {
+   "stock_id": "7717",
+   "name": "萊德光電-KY",
+   "industry": "通信網路業",
+   "market": "TPEX",
+   "tier": "watch",
+   "date": "2026-12-08",
+   "close": 695.0,
+   "ret_5d_pct": 3.42,
+   "ret_20d_pct": 77.75,
+   "relative_5d_pct": 9.59,
+   "relative_20d_pct": 86.49,
+   "ma20": 555.83,
+   "ma60": 517.92,
+   "ma20_slope_5d_pct": 16.9,
+   "high20": 739.0,
+   "high60": 739.0,
+   "vol20": 1175.0,
+   "vol_ratio": 0.34,
+   "reasons": [
+    "接近60日高",
+    "20日高附近",
+    "MA20在MA60上方且上彎",
+    "20日均量足夠",
+    "20日漲幅達標",
+    "20日相對大盤強"
+   ],
+   "themes": [
+    {
+     "id": "networking_communication",
+     "label": "通訊網路",
+     "category": ""
+    }
+   ],
+   "first_seen_date": "2026-12-08",
+   "days_since_first_seen": 0,
+   "latest_entered": true,
+   "previous_tier": "leader",
+   "tier_changed": true
+  },
+  {
+   "stock_id": "5521",
+   "name": "工信",
+   "industry": "建材營造",
+   "market": "TWSE",
+   "tier": "watch",
+   "date": "2026-12-08",
+   "close": 11.75,
+   "ret_5d_pct": 3.52,
+   "ret_20d_pct": 5.38,
+   "relative_5d_pct": 9.69,
+   "relative_20d_pct": 14.13,
+   "ma20": 11.21,
+   "ma60": 11.02,
+   "ma20_slope_5d_pct": 1.08,
+   "high20": 11.9,
+   "high60": 11.9,
+   "vol20": 2339.0,
+   "vol_ratio": 0.88,
+   "reasons": [
+    "接近60日高",
+    "20日高附近",
+    "MA20在MA60上方且上彎",
+    "20日均量足夠",
+    "量能未萎縮",
+    "20日相對大盤強"
+   ],
+   "themes": [
+    {
+     "id": "construction_real_estate",
+     "label": "營建資產",
+     "category": ""
+    }
+   ],
+   "first_seen_date": "2026-12-08",
+   "days_since_first_seen": 0,
+   "latest_entered": true,
+   "previous_tier": "watch",
+   "tier_changed": false
+  },
+  {
+   "stock_id": "6150",
+   "name": "撼訊",
+   "industry": "電腦及週邊設備業",
+   "market": "TPEX",
+   "tier": "leader",
+   "date": "2026-12-08",
+   "close": 83.7,
+   "ret_5d_pct": 4.49,
+   "ret_20d_pct": 19.57,
+   "relative_5d_pct": 10.66,
+   "relative_20d_pct": 28.32,
+   "ma20": 75.05,
+   "ma60": 68.97,
+   "ma20_slope_5d_pct": 5.17,
+   "high20": 89.4,
+   "high60": 89.4,
+   "vol20": 3239.0,
+   "vol_ratio": 1.62,
+   "reasons": [
+    "接近60日高",
+    "20日高附近",
+    "MA20在MA60上方且上彎",
+    "20日均量足夠",
+    "量能未萎縮",
+    "20日漲幅達標",
+    "20日相對大盤強"
+   ],
+   "themes": [
+    {
+     "id": "computer_peripherals",
+     "label": "電腦週邊",
+     "category": ""
+    }
+   ],
+   "first_seen_date": "2026-12-08",
+   "days_since_first_seen": 0,
+   "latest_entered": true,
+   "previous_tier": "leader",
+   "tier_changed": false
+  },
+  {
+   "stock_id": "6140",
+   "name": "訊達",
+   "industry": "資訊服務業",
+   "market": "TPEX",
+   "tier": "leader",
+   "date": "2026-12-08",
+   "close": 41.5,
+   "ret_5d_pct": 19.25,
+   "ret_20d_pct": 73.64,
+   "relative_5d_pct": 25.42,
+   "relative_20d_pct": 82.39,
+   "ma20": 32.69,
+   "ma60": 24.85,
+   "ma20_slope_5d_pct": 13.35,
+   "high20": 43.2,
+   "high60": 43.2,
+   "vol20": 8752.0,
+   "vol_ratio": 2.12,
+   "reasons": [
+    "接近60日高",
+    "20日高附近",
+    "MA20在MA60上方且上彎",
+    "20日均量足夠",
+    "量能未萎縮",
+    "20日漲幅達標",
+    "20日相對大盤強"
+   ],
+   "themes": [
+    {
+     "id": "cloud_software",
+     "label": "雲端軟體",
+     "category": ""
+    }
+   ],
+   "first_seen_date": "2026-12-08",
+   "days_since_first_seen": 0,
+   "latest_entered": true,
+   "previous_tier": "watch",
+   "tier_changed": true
+  },
+  {
+   "stock_id": "3661",
+   "name": "世芯-KY",
+   "industry": "半導體業",
+   "market": "TWSE",
+   "tier": "leader",
+   "date": "2026-12-08",
+   "close": 4150.0,
+   "ret_5d_pct": -1.89,
+   "ret_20d_pct": 21.35,
+   "relative_5d_pct": 4.28,
+   "relative_20d_pct": 30.09,
+   "ma20": 3828.25,
+   "ma60": 3710.83,
+   "ma20_slope_5d_pct": 7.11,
+   "high20": 4570.0,
+   "high60": 4570.0,
+   "vol20": 4163.0,
+   "vol_ratio": 0.9,
+   "reasons": [
+    "接近60日高",
+    "20日高附近",
+    "MA20在MA60上方且上彎",
+    "20日均量足夠",
+    "量能未萎縮",
+    "20日漲幅達標",
+    "20日相對大盤強"
+   ],
+   "themes": [
+    {
+     "id": "semiconductor_supply_chain",
+     "label": "半導體供應鏈",
+     "category": ""
+    },
+    {
+     "id": "ic_design",
+     "label": "IC設計",
+     "category": ""
+    }
+   ],
+   "first_seen_date": "2026-12-08",
+   "days_since_first_seen": 0,
+   "latest_entered": true,
+   "previous_tier": "leader",
+   "tier_changed": false
+  },
+  {
+   "stock_id": "2501",
+   "name": "國建",
+   "industry": "建材營造",
+   "market": "TWSE",
+   "tier": "leader",
+   "date": "2026-12-08",
+   "close": 22.35,
+   "ret_5d_pct": 3.95,
+   "ret_20d_pct": 8.76,
+   "relative_5d_pct": 10.12,
+   "relative_20d_pct": 17.5,
+   "ma20": 21.1,
+   "ma60": 20.93,
+   "ma20_slope_5d_pct": 1.3,
+   "high20": 22.45,
+   "high60": 22.85,
+   "vol20": 2093.0,
+   "vol_ratio": 1.47,
+   "reasons": [
+    "接近60日高",
+    "20日高附近",
+    "MA20在MA60上方且上彎",
+    "20日均量足夠",
+    "量能未萎縮",
+    "20日漲幅達標",
+    "20日相對大盤強"
+   ],
+   "themes": [
+    {
+     "id": "construction_real_estate",
+     "label": "營建資產",
+     "category": ""
+    }
+   ],
+   "first_seen_date": "2026-12-08",
+   "days_since_first_seen": 0,
+   "latest_entered": true,
+   "previous_tier": "watch",
+   "tier_changed": true
+  },
+  {
+   "stock_id": "2254",
+   "name": "巨鎧精密-創",
+   "industry": "創新版股票",
+   "market": "TWSE",
+   "tier": "leader",
+   "date": "2026-12-08",
+   "close": 120.0,
+   "ret_5d_pct": 7.14,
+   "ret_20d_pct": 8.11,
+   "relative_5d_pct": 13.31,
+   "relative_20d_pct": 16.85,
+   "ma20": 111.45,
+   "ma60": 98.4,
+   "ma20_slope_5d_pct": 1.2,
+   "high20": 121.0,
+   "high60": 121.0,
+   "vol20": 3165.0,
+   "vol_ratio": 1.24,
+   "reasons": [
+    "接近60日高",
+    "20日高附近",
+    "MA20在MA60上方且上彎",
+    "20日均量足夠",
+    "量能未萎縮",
+    "20日漲幅達標",
+    "20日相對大盤強"
+   ],
+   "themes": [
+    {
+     "id": "innovation_board",
+     "label": "創新板",
+     "category": ""
+    }
+   ],
+   "first_seen_date": "2026-12-08",
+   "days_since_first_seen": 0,
+   "latest_entered": true,
+   "previous_tier": "watch",
+   "tier_changed": true
+  },
+  {
+   "stock_id": "1808",
+   "name": "潤隆",
+   "industry": "建材營造",
+   "market": "TWSE",
+   "tier": "leader",
+   "date": "2026-12-08",
+   "close": 43.65,
+   "ret_5d_pct": 4.3,
+   "ret_20d_pct": 21.42,
+   "relative_5d_pct": 10.47,
+   "relative_20d_pct": 30.16,
+   "ma20": 36.66,
+   "ma60": 34.98,
+   "ma20_slope_5d_pct": 4.95,
+   "high20": 46.35,
+   "high60": 46.35,
+   "vol20": 2185.0,
+   "vol_ratio": 2.01,
+   "reasons": [
+    "接近60日高",
+    "20日高附近",
+    "MA20在MA60上方且上彎",
+    "20日均量足夠",
+    "量能未萎縮",
+    "20日漲幅達標",
+    "20日相對大盤強"
+   ],
+   "themes": [
+    {
+     "id": "construction_real_estate",
+     "label": "營建資產",
+     "category": ""
+    }
+   ],
+   "first_seen_date": "2026-12-08",
+   "days_since_first_seen": 0,
+   "latest_entered": true,
+   "previous_tier": "leader",
+   "tier_changed": false
+  },
+  {
+   "stock_id": "1476",
+   "name": "儒鴻",
+   "industry": "紡織纖維",
+   "market": "TWSE",
+   "tier": "leader",
+   "date": "2026-12-08",
+   "close": 401.5,
+   "ret_5d_pct": 3.75,
+   "ret_20d_pct": 15.21,
+   "relative_5d_pct": 9.92,
+   "relative_20d_pct": 23.95,
+   "ma20": 375.82,
+   "ma60": 328.4,
+   "ma20_slope_5d_pct": 2.8,
+   "high20": 401.5,
+   "high60": 401.5,
+   "vol20": 2886.0,
+   "vol_ratio": 1.48,
+   "reasons": [
+    "接近60日高",
+    "20日高附近",
+    "MA20在MA60上方且上彎",
+    "20日均量足夠",
+    "量能未萎縮",
+    "20日漲幅達標",
+    "20日相對大盤強"
+   ],
+   "themes": [
+    {
+     "id": "textile_apparel",
+     "label": "紡織成衣",
+     "category": ""
+    }
+   ],
+   "first_seen_date": "2026-12-08",
+   "days_since_first_seen": 0,
+   "latest_entered": true,
+   "previous_tier": "leader",
+   "tier_changed": false
+  },
   {
    "stock_id": "5522",
    "name": "遠雄",
    "industry": "建材營造",
    "market": "TWSE",
    "tier": "watch",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "close": 62.6,
-   "ret_5d_pct": -1.88,
-   "ret_20d_pct": 10.8,
-   "relative_5d_pct": 3.55,
-   "relative_20d_pct": 17.46,
-   "ma20": 61.5,
-   "ma60": 61.3,
-   "ma20_slope_5d_pct": 1.98,
+   "ret_5d_pct": 0.16,
+   "ret_20d_pct": 11.59,
+   "relative_5d_pct": 6.33,
+   "relative_20d_pct": 20.33,
+   "ma20": 61.83,
+   "ma60": 61.28,
+   "ma20_slope_5d_pct": 2.3,
    "high20": 64.8,
    "high60": 65.2,
-   "vol20": 1131.0,
-   "vol_ratio": 0.36,
+   "vol20": 1105.0,
+   "vol_ratio": 0.42,
    "reasons": [
     "接近60日高",
     "20日高附近",
@@ -585,48 +1292,9 @@
     }
    ],
    "first_seen_date": "2026-12-07",
-   "days_since_first_seen": 0,
+   "days_since_first_seen": 1,
    "latest_entered": true,
-   "previous_tier": null,
-   "tier_changed": false
-  },
-  {
-   "stock_id": "2603",
-   "name": "長榮",
-   "industry": "航運業",
-   "market": "TWSE",
-   "tier": "watch",
-   "date": "2026-12-07",
-   "close": 260.0,
-   "ret_5d_pct": 2.16,
-   "ret_20d_pct": 5.91,
-   "relative_5d_pct": 7.59,
-   "relative_20d_pct": 12.57,
-   "ma20": 254.03,
-   "ma60": 250.41,
-   "ma20_slope_5d_pct": 0.41,
-   "high20": 271.0,
-   "high60": 274.5,
-   "vol20": 19640.0,
-   "vol_ratio": 0.39,
-   "reasons": [
-    "接近60日高",
-    "20日高附近",
-    "MA20在MA60上方且上彎",
-    "20日均量足夠",
-    "20日相對大盤強"
-   ],
-   "themes": [
-    {
-     "id": "shipping_transport",
-     "label": "航運運輸",
-     "category": ""
-    }
-   ],
-   "first_seen_date": "2026-12-07",
-   "days_since_first_seen": 0,
-   "latest_entered": true,
-   "previous_tier": null,
+   "previous_tier": "watch",
    "tier_changed": false
   },
   {
@@ -635,19 +1303,19 @@
    "industry": "資訊服務業",
    "market": "TPEX",
    "tier": "leader",
-   "date": "2026-12-07",
-   "close": 206.0,
-   "ret_5d_pct": 27.95,
-   "ret_20d_pct": 46.62,
-   "relative_5d_pct": 33.38,
-   "relative_20d_pct": 53.28,
-   "ma20": 164.85,
-   "ma60": 106.24,
-   "ma20_slope_5d_pct": 7.52,
+   "date": "2026-12-08",
+   "close": 200.5,
+   "ret_5d_pct": 13.28,
+   "ret_20d_pct": 46.35,
+   "relative_5d_pct": 19.45,
+   "relative_20d_pct": 55.1,
+   "ma20": 168.03,
+   "ma60": 108.61,
+   "ma20_slope_5d_pct": 8.09,
    "high20": 211.5,
    "high60": 211.5,
-   "vol20": 3734.0,
-   "vol_ratio": 1.73,
+   "vol20": 3992.0,
+   "vol_ratio": 1.44,
    "reasons": [
     "接近60日高",
     "20日高附近",
@@ -665,7 +1333,7 @@
     }
    ],
    "first_seen_date": "2026-12-07",
-   "days_since_first_seen": 0,
+   "days_since_first_seen": 1,
    "latest_entered": true,
    "previous_tier": "leader",
    "tier_changed": false
@@ -676,19 +1344,19 @@
    "industry": "建材營造",
    "market": "TWSE",
    "tier": "watch",
-   "date": "2026-12-07",
-   "close": 97.7,
-   "ret_5d_pct": 3.39,
-   "ret_20d_pct": 6.31,
-   "relative_5d_pct": 8.82,
-   "relative_20d_pct": 12.97,
-   "ma20": 93.86,
-   "ma60": 92.86,
-   "ma20_slope_5d_pct": 1.31,
-   "high20": 98.6,
-   "high60": 98.6,
-   "vol20": 1518.0,
-   "vol_ratio": 1.17,
+   "date": "2026-12-08",
+   "close": 99.1,
+   "ret_5d_pct": 4.54,
+   "ret_20d_pct": 5.99,
+   "relative_5d_pct": 10.71,
+   "relative_20d_pct": 14.73,
+   "ma20": 94.14,
+   "ma60": 92.94,
+   "ma20_slope_5d_pct": 1.37,
+   "high20": 100.5,
+   "high60": 100.5,
+   "vol20": 1579.0,
+   "vol_ratio": 1.73,
    "reasons": [
     "接近60日高",
     "20日高附近",
@@ -705,7 +1373,7 @@
     }
    ],
    "first_seen_date": "2026-12-04",
-   "days_since_first_seen": 1,
+   "days_since_first_seen": 2,
    "latest_entered": true,
    "previous_tier": "watch",
    "tier_changed": false
@@ -716,19 +1384,19 @@
    "industry": "生技醫療業",
    "market": "TPEX",
    "tier": "leader",
-   "date": "2026-12-07",
-   "close": 86.1,
-   "ret_5d_pct": 31.45,
-   "ret_20d_pct": 77.34,
-   "relative_5d_pct": 36.88,
-   "relative_20d_pct": 84.0,
-   "ma20": 67.88,
-   "ma60": 50.62,
-   "ma20_slope_5d_pct": 11.17,
-   "high20": 86.1,
-   "high60": 86.1,
-   "vol20": 1918.0,
-   "vol_ratio": 2.16,
+   "date": "2026-12-08",
+   "close": 82.4,
+   "ret_5d_pct": 14.44,
+   "ret_20d_pct": 54.31,
+   "relative_5d_pct": 20.61,
+   "relative_20d_pct": 63.05,
+   "ma20": 69.33,
+   "ma60": 51.58,
+   "ma20_slope_5d_pct": 11.28,
+   "high20": 89.0,
+   "high60": 89.0,
+   "vol20": 1998.0,
+   "vol_ratio": 1.25,
    "reasons": [
     "接近60日高",
     "20日高附近",
@@ -746,126 +1414,177 @@
     }
    ],
    "first_seen_date": "2026-12-04",
-   "days_since_first_seen": 1,
+   "days_since_first_seen": 2,
    "latest_entered": true,
    "previous_tier": "leader",
    "tier_changed": false
-  },
-  {
-   "stock_id": "3293",
-   "name": "鈊象",
-   "industry": "文化創意業",
-   "market": "TPEX",
-   "tier": "watch",
-   "date": "2026-12-07",
-   "close": 802.0,
-   "ret_5d_pct": -0.99,
-   "ret_20d_pct": 7.36,
-   "relative_5d_pct": 4.44,
-   "relative_20d_pct": 14.02,
-   "ma20": 788.0,
-   "ma60": 772.18,
-   "ma20_slope_5d_pct": 1.65,
-   "high20": 831.0,
-   "high60": 831.0,
-   "vol20": 1822.0,
-   "vol_ratio": 0.64,
-   "reasons": [
-    "接近60日高",
-    "20日高附近",
-    "MA20在MA60上方且上彎",
-    "20日均量足夠",
-    "20日相對大盤強"
-   ],
-   "themes": [
-    {
-     "id": "cultural_creative",
-     "label": "文創內容",
-     "category": ""
-    }
-   ],
-   "first_seen_date": "2026-12-02",
-   "days_since_first_seen": 3,
-   "latest_entered": true,
-   "previous_tier": "leader",
-   "tier_changed": true
-  },
-  {
-   "stock_id": "3029",
-   "name": "零壹",
-   "industry": "資訊服務業",
-   "market": "TWSE",
-   "tier": "watch",
-   "date": "2026-12-07",
-   "close": 152.0,
-   "ret_5d_pct": 23.58,
-   "ret_20d_pct": 33.33,
-   "relative_5d_pct": 29.01,
-   "relative_20d_pct": 40.0,
-   "ma20": 125.42,
-   "ma60": 121.0,
-   "ma20_slope_5d_pct": 5.53,
-   "high20": 158.0,
-   "high60": 158.0,
-   "vol20": 7348.0,
-   "vol_ratio": 4.32,
-   "reasons": [
-    "接近60日高",
-    "20日高附近",
-    "MA20在MA60上方且上彎",
-    "20日均量足夠",
-    "量能未萎縮",
-    "20日漲幅達標",
-    "20日相對大盤強",
-    "爆量需人工確認"
-   ],
-   "themes": [
-    {
-     "id": "cloud_software",
-     "label": "雲端軟體",
-     "category": ""
-    }
-   ],
-   "first_seen_date": "2026-12-02",
-   "days_since_first_seen": 3,
-   "latest_entered": true,
-   "previous_tier": "leader",
-   "tier_changed": true
   }
  ],
  "themes": [
   {
    "theme_id": "cloud_software",
    "label": "雲端軟體",
-   "leader_count": 2,
-   "watch_count": 1,
+   "leader_count": 4,
+   "watch_count": 0,
    "members": [
+    {
+     "stock_id": "6140",
+     "name": "訊達",
+     "tier": "leader",
+     "ret_20d_pct": 73.64,
+     "relative_20d_pct": 82.39
+    },
     {
      "stock_id": "6690",
      "name": "安碁資訊",
      "tier": "leader",
-     "ret_20d_pct": 62.63,
-     "relative_20d_pct": 69.3
+     "ret_20d_pct": 56.91,
+     "relative_20d_pct": 65.66
     },
     {
      "stock_id": "8099",
      "name": "大世科",
      "tier": "leader",
-     "ret_20d_pct": 46.62,
-     "relative_20d_pct": 53.28
+     "ret_20d_pct": 46.35,
+     "relative_20d_pct": 55.1
     },
     {
      "stock_id": "3029",
      "name": "零壹",
-     "tier": "watch",
-     "ret_20d_pct": 33.33,
-     "relative_20d_pct": 40.0
+     "tier": "leader",
+     "ret_20d_pct": 21.2,
+     "relative_20d_pct": 29.94
     }
    ],
    "strong_theme": true,
-   "member_count": 3,
-   "avg_ret_20d_pct": 47.53,
-   "avg_relative_20d_pct": 54.19
+   "member_count": 4,
+   "avg_ret_20d_pct": 49.52,
+   "avg_relative_20d_pct": 58.27
+  },
+  {
+   "theme_id": "construction_real_estate",
+   "label": "營建資產",
+   "leader_count": 2,
+   "watch_count": 3,
+   "members": [
+    {
+     "stock_id": "1808",
+     "name": "潤隆",
+     "tier": "leader",
+     "ret_20d_pct": 21.42,
+     "relative_20d_pct": 30.16
+    },
+    {
+     "stock_id": "2501",
+     "name": "國建",
+     "tier": "leader",
+     "ret_20d_pct": 8.76,
+     "relative_20d_pct": 17.5
+    },
+    {
+     "stock_id": "5522",
+     "name": "遠雄",
+     "tier": "watch",
+     "ret_20d_pct": 11.59,
+     "relative_20d_pct": 20.33
+    },
+    {
+     "stock_id": "2548",
+     "name": "華固",
+     "tier": "watch",
+     "ret_20d_pct": 5.99,
+     "relative_20d_pct": 14.73
+    },
+    {
+     "stock_id": "5521",
+     "name": "工信",
+     "tier": "watch",
+     "ret_20d_pct": 5.38,
+     "relative_20d_pct": 14.13
+    }
+   ],
+   "strong_theme": true,
+   "member_count": 5,
+   "avg_ret_20d_pct": 10.63,
+   "avg_relative_20d_pct": 19.37
+  },
+  {
+   "theme_id": "textile_apparel",
+   "label": "紡織成衣",
+   "leader_count": 2,
+   "watch_count": 0,
+   "members": [
+    {
+     "stock_id": "1477",
+     "name": "聚陽",
+     "tier": "leader",
+     "ret_20d_pct": 27.15,
+     "relative_20d_pct": 35.89
+    },
+    {
+     "stock_id": "1476",
+     "name": "儒鴻",
+     "tier": "leader",
+     "ret_20d_pct": 15.21,
+     "relative_20d_pct": 23.95
+    }
+   ],
+   "strong_theme": false,
+   "member_count": 2,
+   "avg_ret_20d_pct": 21.18,
+   "avg_relative_20d_pct": 29.92
+  },
+  {
+   "theme_id": "computer_peripherals",
+   "label": "電腦週邊",
+   "leader_count": 1,
+   "watch_count": 1,
+   "members": [
+    {
+     "stock_id": "6150",
+     "name": "撼訊",
+     "tier": "leader",
+     "ret_20d_pct": 19.57,
+     "relative_20d_pct": 28.32
+    },
+    {
+     "stock_id": "5490",
+     "name": "同亨",
+     "tier": "watch",
+     "ret_20d_pct": 28.85,
+     "relative_20d_pct": 37.59
+    }
+   ],
+   "strong_theme": false,
+   "member_count": 2,
+   "avg_ret_20d_pct": 24.21,
+   "avg_relative_20d_pct": 32.95
+  },
+  {
+   "theme_id": "other_diversified",
+   "label": "其他多元",
+   "leader_count": 1,
+   "watch_count": 1,
+   "members": [
+    {
+     "stock_id": "6199",
+     "name": "天品",
+     "tier": "leader",
+     "ret_20d_pct": 8.06,
+     "relative_20d_pct": 16.8
+    },
+    {
+     "stock_id": "9933",
+     "name": "中鼎",
+     "tier": "watch",
+     "ret_20d_pct": 25.26,
+     "relative_20d_pct": 34.01
+    }
+   ],
+   "strong_theme": false,
+   "member_count": 2,
+   "avg_ret_20d_pct": 16.66,
+   "avg_relative_20d_pct": 25.41
   },
   {
    "theme_id": "biotech_medical",
@@ -877,123 +1596,109 @@
      "stock_id": "4174",
      "name": "浩鼎",
      "tier": "leader",
-     "ret_20d_pct": 77.34,
-     "relative_20d_pct": 84.0
+     "ret_20d_pct": 54.31,
+     "relative_20d_pct": 63.05
     }
    ],
    "strong_theme": false,
    "member_count": 1,
-   "avg_ret_20d_pct": 77.34,
-   "avg_relative_20d_pct": 84.0
-  },
-  {
-   "theme_id": "other_diversified",
-   "label": "其他多元",
-   "leader_count": 0,
-   "watch_count": 2,
-   "members": [
-    {
-     "stock_id": "9933",
-     "name": "中鼎",
-     "tier": "watch",
-     "ret_20d_pct": 29.41,
-     "relative_20d_pct": 36.07
-    },
-    {
-     "stock_id": "6199",
-     "name": "天品",
-     "tier": "watch",
-     "ret_20d_pct": 6.97,
-     "relative_20d_pct": 13.63
-    }
-   ],
-   "strong_theme": false,
-   "member_count": 2,
-   "avg_ret_20d_pct": 18.19,
-   "avg_relative_20d_pct": 24.85
-  },
-  {
-   "theme_id": "construction_real_estate",
-   "label": "營建資產",
-   "leader_count": 0,
-   "watch_count": 2,
-   "members": [
-    {
-     "stock_id": "5522",
-     "name": "遠雄",
-     "tier": "watch",
-     "ret_20d_pct": 10.8,
-     "relative_20d_pct": 17.46
-    },
-    {
-     "stock_id": "2548",
-     "name": "華固",
-     "tier": "watch",
-     "ret_20d_pct": 6.31,
-     "relative_20d_pct": 12.97
-    }
-   ],
-   "strong_theme": false,
-   "member_count": 2,
-   "avg_ret_20d_pct": 8.55,
-   "avg_relative_20d_pct": 15.21
-  },
-  {
-   "theme_id": "computer_peripherals",
-   "label": "電腦週邊",
-   "leader_count": 0,
-   "watch_count": 1,
-   "members": [
-    {
-     "stock_id": "5490",
-     "name": "同亨",
-     "tier": "watch",
-     "ret_20d_pct": 29.52,
-     "relative_20d_pct": 36.18
-    }
-   ],
-   "strong_theme": false,
-   "member_count": 1,
-   "avg_ret_20d_pct": 29.52,
-   "avg_relative_20d_pct": 36.18
+   "avg_ret_20d_pct": 54.31,
+   "avg_relative_20d_pct": 63.05
   },
   {
    "theme_id": "steel_materials",
    "label": "鋼鐵材料",
-   "leader_count": 0,
-   "watch_count": 1,
+   "leader_count": 1,
+   "watch_count": 0,
    "members": [
     {
      "stock_id": "8415",
      "name": "大國鋼",
-     "tier": "watch",
-     "ret_20d_pct": 27.51,
-     "relative_20d_pct": 34.18
+     "tier": "leader",
+     "ret_20d_pct": 36.2,
+     "relative_20d_pct": 44.95
     }
    ],
    "strong_theme": false,
    "member_count": 1,
-   "avg_ret_20d_pct": 27.51,
-   "avg_relative_20d_pct": 34.18
+   "avg_ret_20d_pct": 36.2,
+   "avg_relative_20d_pct": 44.95
   },
   {
-   "theme_id": "textile_apparel",
-   "label": "紡織成衣",
+   "theme_id": "ic_design",
+   "label": "IC設計",
+   "leader_count": 1,
+   "watch_count": 0,
+   "members": [
+    {
+     "stock_id": "3661",
+     "name": "世芯-KY",
+     "tier": "leader",
+     "ret_20d_pct": 21.35,
+     "relative_20d_pct": 30.09
+    }
+   ],
+   "strong_theme": false,
+   "member_count": 1,
+   "avg_ret_20d_pct": 21.35,
+   "avg_relative_20d_pct": 30.09
+  },
+  {
+   "theme_id": "semiconductor_supply_chain",
+   "label": "半導體供應鏈",
+   "leader_count": 1,
+   "watch_count": 0,
+   "members": [
+    {
+     "stock_id": "3661",
+     "name": "世芯-KY",
+     "tier": "leader",
+     "ret_20d_pct": 21.35,
+     "relative_20d_pct": 30.09
+    }
+   ],
+   "strong_theme": false,
+   "member_count": 1,
+   "avg_ret_20d_pct": 21.35,
+   "avg_relative_20d_pct": 30.09
+  },
+  {
+   "theme_id": "innovation_board",
+   "label": "創新板",
+   "leader_count": 1,
+   "watch_count": 0,
+   "members": [
+    {
+     "stock_id": "2254",
+     "name": "巨鎧精密-創",
+     "tier": "leader",
+     "ret_20d_pct": 8.11,
+     "relative_20d_pct": 16.85
+    }
+   ],
+   "strong_theme": false,
+   "member_count": 1,
+   "avg_ret_20d_pct": 8.11,
+   "avg_relative_20d_pct": 16.85
+  },
+  {
+   "theme_id": "networking_communication",
+   "label": "通訊網路",
    "leader_count": 0,
    "watch_count": 1,
    "members": [
     {
-     "stock_id": "1477",
-     "name": "聚陽",
+     "stock_id": "7717",
+     "name": "萊德光電-KY",
      "tier": "watch",
-     "ret_20d_pct": 15.51,
-     "relative_20d_pct": 22.17
+     "ret_20d_pct": 77.75,
+     "relative_20d_pct": 86.49
     }
    ],
    "strong_theme": false,
    "member_count": 1,
-   "avg_ret_20d_pct": 15.51,
-   "avg_relative_20d_pct": 22.17
+   "avg_ret_20d_pct": 77.75,
+   "avg_relative_20d_pct": 86.49
   },
   {
    "theme_id": "cultural_creative",
@@ -1005,33 +1710,14 @@
      "stock_id": "3293",
      "name": "鈊象",
      "tier": "watch",
-     "ret_20d_pct": 7.36,
-     "relative_20d_pct": 14.02
+     "ret_20d_pct": 5.97,
+     "relative_20d_pct": 14.71
     }
    ],
    "strong_theme": false,
    "member_count": 1,
-   "avg_ret_20d_pct": 7.36,
-   "avg_relative_20d_pct": 14.02
-  },
-  {
-   "theme_id": "shipping_transport",
-   "label": "航運運輸",
-   "leader_count": 0,
-   "watch_count": 1,
-   "members": [
-    {
-     "stock_id": "2603",
-     "name": "長榮",
-     "tier": "watch",
-     "ret_20d_pct": 5.91,
-     "relative_20d_pct": 12.57
-    }
-   ],
-   "strong_theme": false,
-   "member_count": 1,
-   "avg_ret_20d_pct": 5.91,
-   "avg_relative_20d_pct": 12.57
+   "avg_ret_20d_pct": 5.97,
+   "avg_relative_20d_pct": 14.71
   }
  ]
 }
