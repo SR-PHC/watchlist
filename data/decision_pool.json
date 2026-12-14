@@ -1,20 +1,235 @@
 {
- "updated": "2026-12-11T17:01:49+08:00",
- "data_date": "2026-12-11",
+ "updated": "2026-12-14T17:01:45+08:00",
+ "data_date": "2026-12-14",
  "criteria": {
   "neckline_confirmed": "neckline_track.active entry_date == neckline_candidates.updated",
   "resonance": "pool_resonance.level >= 3（三池共振）, resonance_date <= 3 trading days, first_entry_date <= 10 trading days, current >= MA20, first-entry drawdown >= -8%",
   "trend_45_65": "big_holder_trend.stat_bucket_60d == \"45-65\", 0% <= week_chg_pct <= 10%, pullback_from_60d_high_pct >= -15%, vol_20d_avg >= 1000"
  },
  "summary": {
-  "total": 0,
-  "neckline_confirmed": 0,
-  "resonance": 0,
-  "trend_45_65": 0,
+  "total": 3,
+  "neckline_confirmed": 2,
+  "resonance": 1,
+  "trend_45_65": 1,
   "excluded": {
    "resonance": 2,
-   "trend_45_65": 5
+   "trend_45_65": 3
   }
  },
- "rows": []
+ "rows": [
+  {
+   "stock_id": "2453",
+   "name": "凌群",
+   "industry": "資訊服務業",
+   "reasons": [
+    "neckline_confirmed",
+    "resonance"
+   ],
+   "reason_labels": [
+    "頸線當日進場",
+    "三池共振"
+   ],
+   "status": "今日進場",
+   "current_price": 63.6,
+   "signal_date": "2026-12-14",
+   "volume": 3630.0,
+   "vol_20d_avg": 3783.15,
+   "sources": [
+    {
+     "stock_id": "2453",
+     "name": "凌群",
+     "industry": "資訊服務業",
+     "entry_date": "2026-12-14",
+     "expire_date": "2026-12-28",
+     "days_remaining": 11,
+     "entry_price": 64.0,
+     "current_price": 63.6,
+     "pnl_pct": -0.62,
+     "entry_type_label": "緩降型",
+     "early_type_label": "盤中過前高",
+     "neckline_price": 58.5,
+     "pinned": false
+    },
+    {
+     "stock_id": "2453",
+     "name": "凌群",
+     "industry": "資服",
+     "level": 3,
+     "pools": {
+      "趨勢": {
+       "entry_date": "2026-12-05",
+       "entry_price": 65.5,
+       "current_price": 63.6,
+       "pnl_pct": -2.9,
+       "expire_date": "2026-12-19",
+       "days_remaining": 5
+      },
+      "突破": {
+       "entry_date": "2026-12-03",
+       "entry_price": 65.7,
+       "current_price": 63.6,
+       "pnl_pct": -3.2,
+       "expire_date": "2026-12-17",
+       "days_remaining": 4
+      },
+      "頸線": {
+       "entry_date": "2026-12-14",
+       "entry_price": 64.0,
+       "current_price": 63.6,
+       "pnl_pct": -0.62,
+       "expire_date": "2026-12-28",
+       "days_remaining": 11
+      }
+     },
+     "current_price": 63.6,
+     "resonance_date": "2026-12-14",
+     "first_entry_date": "2026-12-03",
+     "pool_names": "趨勢 / 突破 / 頸線",
+     "workbench_filter": "新鮮共振且結構未破"
+    }
+   ]
+  },
+  {
+   "stock_id": "2480",
+   "name": "敦陽科",
+   "industry": "資訊服務業",
+   "reasons": [
+    "neckline_confirmed"
+   ],
+   "reason_labels": [
+    "頸線當日進場"
+   ],
+   "status": "今日進場",
+   "current_price": 188.0,
+   "signal_date": "2026-12-14",
+   "volume": 1120.0,
+   "vol_20d_avg": 1069.75,
+   "sources": [
+    {
+     "stock_id": "2480",
+     "name": "敦陽科",
+     "industry": "資訊服務業",
+     "entry_date": "2026-12-14",
+     "expire_date": "2026-12-28",
+     "days_remaining": 11,
+     "entry_price": 189.5,
+     "current_price": 188.0,
+     "pnl_pct": -0.79,
+     "entry_type_label": "急殺型",
+     "early_type_label": "盤中過前高",
+     "neckline_price": 197.0,
+     "pinned": false
+    }
+   ]
+  },
+  {
+   "stock_id": "8415",
+   "name": "大國鋼",
+   "industry": "櫃鋼鐵",
+   "reasons": [
+    "trend_45_65"
+   ],
+   "reason_labels": [
+    "趨勢大戶45-65"
+   ],
+   "status": "趨勢45-65",
+   "current_price": 51.0,
+   "signal_date": "2026-12-14",
+   "volume": 2942.0,
+   "vol_20d_avg": 4884.0,
+   "sources": [
+    {
+     "stock_id": "8415",
+     "name": "大國鋼",
+     "industry": "櫃鋼鐵",
+     "market_cap": 357.9,
+     "big_pct_1000": 90.47,
+     "big_pct_400": 93.92,
+     "chg_1w_1000": 0.19,
+     "chg_1w_400": 0.06,
+     "big_trend_1000": [
+      90.21,
+      90.15,
+      90.3,
+      90.47
+     ],
+     "big_trend_400": [
+      93.47,
+      93.48,
+      93.86,
+      93.92
+     ],
+     "date_labels": [
+      "11/20",
+      "11/27",
+      "12/04",
+      "12/11"
+     ],
+     "tags": [
+      "400張4週連增"
+     ],
+     "signal_score": 2,
+     "sources": [
+      "big_holder_trend"
+     ],
+     "price_date": "2026-12-11",
+     "close": 51.0,
+     "entry_date": "2026-12-11",
+     "entry_close": 50.7,
+     "latest_price_date": "2026-12-14",
+     "latest_close": 51.0,
+     "since_entry_pct": 0.59,
+     "ema20": 45.79,
+     "ema60": 40.99,
+     "ema120": 38.74,
+     "ema200": 37.4,
+     "bullish_aligned": true,
+     "high_60d": 50.7,
+     "low_60d": 34.35,
+     "max_gain_60d": 47.6,
+     "pullback_from_60d_high_pct": 0.0,
+     "vol_20d_avg": 4884,
+     "week_chg_pct": 0.8,
+     "price_filter_pass": true,
+     "stat_bucket_60d": "45-65",
+     "stat_edge": true,
+     "stat_edge_id": "max_gain_60d_45_65",
+     "stat_edge_label": "60日45-65統計優勢區",
+     "stat_edge_range": [
+      45.0,
+      65.0
+     ],
+     "stat_edge_basis": "big_holder_trend 60日最大漲幅分箱回測：45-65% 區間入池後平均漲幅與勝率較佳",
+     "stat_week_0_10": true,
+     "stat_week_0_10_id": "max_gain_45_65_week_0_10",
+     "stat_week_0_10_label": "45-65週漲0-10",
+     "stat_week_0_10_basis": "60日漲幅45-65%、週漲幅0-10%",
+     "pattern_state": "先觀察",
+     "pattern_score": 49.4,
+     "pattern_subs": {
+      "結構": 27,
+      "型態": 8.4,
+      "量價": 5,
+      "位置": 5,
+      "籌碼": 4
+     },
+     "pattern_tags": [
+      "均線多頭",
+      "箱頂整理",
+      "量縮整理",
+      "大戶上升"
+     ],
+     "patterns": [
+      "box_near_top"
+     ],
+     "key_level": 51.3,
+     "invalidation": null,
+     "pattern_confidence": 0.6,
+     "score": 49.4,
+     "score_model": "pattern_score_only_v1",
+     "workbench_filter": "45-65週漲0-10、回落<=15%、量>=1000"
+    }
+   ]
+  }
+ ]
 }
