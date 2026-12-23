@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-22T17:01:33+08:00",
- "data_date": "2026-12-22",
+ "updated": "2026-12-23T17:01:32+08:00",
+ "data_date": "2026-12-23",
  "criteria": {
   "neckline_confirmed": "neckline_track.active entry_date == neckline_candidates.updated",
   "resonance": "pool_resonance.level >= 3（三池共振）, resonance_date <= 3 trading days, first_entry_date <= 10 trading days, current >= MA20, first-entry drawdown >= -8%",
   "trend_45_65": "big_holder_trend.stat_bucket_60d == \"45-65\", 0% <= week_chg_pct <= 10%, pullback_from_60d_high_pct >= -15%, vol_20d_avg >= 1000"
  },
  "summary": {
-  "total": 3,
-  "neckline_confirmed": 1,
+  "total": 2,
+  "neckline_confirmed": 0,
   "resonance": 1,
   "trend_45_65": 1,
   "excluded": {
@@ -17,39 +17,6 @@
   }
  },
  "rows": [
-  {
-   "stock_id": "4561",
-   "name": "健椿",
-   "industry": "電機機械",
-   "reasons": [
-    "neckline_confirmed"
-   ],
-   "reason_labels": [
-    "頸線當日進場"
-   ],
-   "status": "今日進場",
-   "current_price": 51.4,
-   "signal_date": "2026-12-22",
-   "volume": 4188.0,
-   "vol_20d_avg": 1196.5,
-   "sources": [
-    {
-     "stock_id": "4561",
-     "name": "健椿",
-     "industry": "電機機械",
-     "entry_date": "2026-12-22",
-     "expire_date": "2027-01-05",
-     "days_remaining": 11,
-     "entry_price": 51.4,
-     "current_price": 51.4,
-     "pnl_pct": 0.0,
-     "entry_type_label": "急殺型",
-     "early_type_label": "盤中過前高",
-     "neckline_price": 49.5,
-     "pinned": false
-    }
-   ]
-  },
   {
    "stock_id": "6416",
    "name": "瑞祺電通",
@@ -61,10 +28,10 @@
     "三池共振"
    ],
    "status": "三池共振",
-   "current_price": 168.5,
+   "current_price": 169.5,
    "signal_date": "2026-12-22",
-   "volume": 10799.0,
-   "vol_20d_avg": 5533.2,
+   "volume": 7774.0,
+   "vol_20d_avg": 5884.35,
    "sources": [
     {
      "stock_id": "6416",
@@ -75,29 +42,29 @@
       "趨勢": {
        "entry_date": "2026-12-19",
        "entry_price": 159.5,
-       "current_price": 168.5,
-       "pnl_pct": 5.64,
+       "current_price": 169.5,
+       "pnl_pct": 6.27,
        "expire_date": "2027-01-02",
-       "days_remaining": 11
+       "days_remaining": 10
       },
       "突破": {
        "entry_date": "2026-12-22",
        "entry_price": 168.5,
-       "current_price": 168.5,
-       "pnl_pct": 0.0,
+       "current_price": 169.5,
+       "pnl_pct": 0.59,
        "expire_date": "2027-01-05",
-       "days_remaining": 11
+       "days_remaining": 10
       },
       "頸線": {
        "entry_date": "2026-12-10",
        "entry_price": 130.0,
-       "current_price": 168.5,
-       "pnl_pct": 29.62,
+       "current_price": 169.5,
+       "pnl_pct": 30.38,
        "expire_date": "2026-12-24",
-       "days_remaining": 3
+       "days_remaining": 2
       }
      },
-     "current_price": 168.5,
+     "current_price": 169.5,
      "resonance_date": "2026-12-22",
      "first_entry_date": "2026-12-10",
      "pool_names": "趨勢 / 突破 / 頸線",
@@ -116,9 +83,9 @@
     "趨勢大戶45-65"
    ],
    "status": "趨勢45-65",
-   "current_price": 53.0,
-   "signal_date": "2026-12-22",
-   "volume": 1125.0,
+   "current_price": 53.1,
+   "signal_date": "2026-12-23",
+   "volume": 1090.0,
    "vol_20d_avg": 3970.0,
    "sources": [
     {
@@ -156,12 +123,12 @@
       "big_holder_trend"
      ],
      "price_date": "2026-12-18",
-     "close": 53.0,
+     "close": 53.1,
      "entry_date": "2026-12-18",
      "entry_close": 52.2,
-     "latest_price_date": "2026-12-22",
-     "latest_close": 53.0,
-     "since_entry_pct": 1.53,
+     "latest_price_date": "2026-12-23",
+     "latest_close": 53.1,
+     "since_entry_pct": 1.72,
      "ema20": 48.15,
      "ema60": 42.64,
      "ema120": 39.78,
@@ -188,12 +155,12 @@
      "stat_week_0_10_label": "45-65週漲0-10",
      "stat_week_0_10_basis": "60日漲幅45-65%、週漲幅0-10%",
      "pattern_state": "值得看圖",
-     "pattern_score": 70.7,
+     "pattern_score": 74.7,
      "pattern_subs": {
       "結構": 27,
       "型態": 18.7,
       "量價": 10,
-      "位置": 11,
+      "位置": 15,
       "籌碼": 4
      },
      "pattern_tags": [
@@ -208,7 +175,7 @@
      "key_level": 51.3,
      "invalidation": 49.76,
      "pattern_confidence": 0.85,
-     "score": 70.7,
+     "score": 74.7,
      "score_model": "pattern_score_only_v1",
      "workbench_filter": "45-65週漲0-10、回落<=15%、量>=1000"
     }
