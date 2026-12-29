@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-28T17:01:39+08:00",
- "data_date": "2026-12-28",
+ "updated": "2026-12-29T17:01:38+08:00",
+ "data_date": "2026-12-29",
  "criteria": {
   "neckline_confirmed": "neckline_track.active entry_date == neckline_candidates.updated",
   "resonance": "pool_resonance.level >= 3（三池共振）, resonance_date <= 3 trading days, first_entry_date <= 10 trading days, current >= MA20, first-entry drawdown >= -8%",
   "trend_45_65": "big_holder_trend.stat_bucket_60d == \"45-65\", 0% <= week_chg_pct <= 10%, pullback_from_60d_high_pct >= -15%, vol_20d_avg >= 1000"
  },
  "summary": {
-  "total": 6,
-  "neckline_confirmed": 4,
+  "total": 17,
+  "neckline_confirmed": 15,
   "resonance": 2,
   "trend_45_65": 1,
   "excluded": {
-   "resonance": 0,
+   "resonance": 1,
    "trend_45_65": 2
   }
  },
  "rows": [
   {
-   "stock_id": "8050",
-   "name": "廣積",
-   "industry": "電腦及週邊設備業",
+   "stock_id": "3147",
+   "name": "大綜",
+   "industry": "資訊服務業",
    "reasons": [
     "neckline_confirmed",
     "resonance"
@@ -30,26 +30,543 @@
     "三池共振"
    ],
    "status": "今日進場",
-   "current_price": 73.3,
-   "signal_date": "2026-12-28",
-   "volume": 18934.0,
-   "vol_20d_avg": 6668.75,
+   "current_price": 342.0,
+   "signal_date": "2026-12-29",
+   "volume": 1362.0,
+   "vol_20d_avg": 2217.5,
    "sources": [
     {
-     "stock_id": "8050",
-     "name": "廣積",
-     "industry": "電腦及週邊設備業",
-     "entry_date": "2026-12-28",
-     "expire_date": "2027-01-11",
+     "stock_id": "3147",
+     "name": "大綜",
+     "industry": "資訊服務業",
+     "entry_date": "2026-12-29",
+     "expire_date": "2027-01-12",
      "days_remaining": 11,
-     "entry_price": 73.3,
-     "current_price": 73.3,
+     "entry_price": 349.0,
+     "current_price": 342.0,
+     "pnl_pct": -2.01,
+     "entry_type_label": "急殺型",
+     "early_type_label": "盤中過前高",
+     "neckline_price": 351.0,
+     "pinned": false
+    },
+    {
+     "stock_id": "3147",
+     "name": "大綜",
+     "industry": "櫃資服",
+     "level": 3,
+     "pools": {
+      "趨勢": {
+       "entry_date": "2026-12-26",
+       "entry_price": 345.5,
+       "current_price": 342.0,
+       "pnl_pct": -1.01,
+       "expire_date": "2027-01-09",
+       "days_remaining": 11
+      },
+      "突破": {
+       "entry_date": "2026-12-17",
+       "entry_price": 360.5,
+       "current_price": 342.0,
+       "pnl_pct": -5.13,
+       "expire_date": "2026-12-31",
+       "days_remaining": 3
+      },
+      "頸線": {
+       "entry_date": "2026-12-29",
+       "entry_price": 349.0,
+       "current_price": 342.0,
+       "pnl_pct": -2.01,
+       "expire_date": "2027-01-12",
+       "days_remaining": 11
+      }
+     },
+     "current_price": 342.0,
+     "resonance_date": "2026-12-29",
+     "first_entry_date": "2026-12-17",
+     "pool_names": "趨勢 / 突破 / 頸線",
+     "workbench_filter": "新鮮共振且結構未破"
+    }
+   ]
+  },
+  {
+   "stock_id": "1802",
+   "name": "台玻",
+   "industry": "玻璃陶瓷",
+   "reasons": [
+    "neckline_confirmed"
+   ],
+   "reason_labels": [
+    "頸線當日進場"
+   ],
+   "status": "今日進場",
+   "current_price": 52.0,
+   "signal_date": "2026-12-29",
+   "volume": 98914.0,
+   "vol_20d_avg": 159143.95,
+   "sources": [
+    {
+     "stock_id": "1802",
+     "name": "台玻",
+     "industry": "玻璃陶瓷",
+     "entry_date": "2026-12-29",
+     "expire_date": "2027-01-12",
+     "days_remaining": 11,
+     "entry_price": 51.0,
+     "current_price": 52.0,
+     "pnl_pct": 1.96,
+     "entry_type_label": "急殺型",
+     "early_type_label": "盤中過前高",
+     "neckline_price": 53.5,
+     "pinned": false
+    }
+   ]
+  },
+  {
+   "stock_id": "2355",
+   "name": "敬鵬",
+   "industry": "電子工業",
+   "reasons": [
+    "neckline_confirmed"
+   ],
+   "reason_labels": [
+    "頸線當日進場"
+   ],
+   "status": "今日進場",
+   "current_price": 57.2,
+   "signal_date": "2026-12-29",
+   "volume": 14935.0,
+   "vol_20d_avg": 60746.3,
+   "sources": [
+    {
+     "stock_id": "2355",
+     "name": "敬鵬",
+     "industry": "電子工業",
+     "entry_date": "2026-12-29",
+     "expire_date": "2027-01-12",
+     "days_remaining": 11,
+     "entry_price": 57.2,
+     "current_price": 57.2,
      "pnl_pct": 0.0,
      "entry_type_label": "急殺型",
      "early_type_label": null,
-     "neckline_price": 69.4,
+     "neckline_price": 56.0,
      "pinned": false
-    },
+    }
+   ]
+  },
+  {
+   "stock_id": "2455",
+   "name": "全新",
+   "industry": "通信網路業",
+   "reasons": [
+    "neckline_confirmed"
+   ],
+   "reason_labels": [
+    "頸線當日進場"
+   ],
+   "status": "今日進場",
+   "current_price": 284.0,
+   "signal_date": "2026-12-29",
+   "volume": 8145.0,
+   "vol_20d_avg": 7695.2,
+   "sources": [
+    {
+     "stock_id": "2455",
+     "name": "全新",
+     "industry": "通信網路業",
+     "entry_date": "2026-12-29",
+     "expire_date": "2027-01-12",
+     "days_remaining": 11,
+     "entry_price": 284.0,
+     "current_price": 284.0,
+     "pnl_pct": 0.0,
+     "entry_type_label": "急殺型",
+     "early_type_label": "盤中過前高",
+     "neckline_price": 262.0,
+     "pinned": false
+    }
+   ]
+  },
+  {
+   "stock_id": "3594",
+   "name": "磐儀",
+   "industry": "電腦及週邊設備業",
+   "reasons": [
+    "neckline_confirmed"
+   ],
+   "reason_labels": [
+    "頸線當日進場"
+   ],
+   "status": "今日進場",
+   "current_price": 51.3,
+   "signal_date": "2026-12-29",
+   "volume": 2148.0,
+   "vol_20d_avg": 1914.05,
+   "sources": [
+    {
+     "stock_id": "3594",
+     "name": "磐儀",
+     "industry": "電腦及週邊設備業",
+     "entry_date": "2026-12-29",
+     "expire_date": "2027-01-12",
+     "days_remaining": 11,
+     "entry_price": 51.3,
+     "current_price": 51.3,
+     "pnl_pct": 0.0,
+     "entry_type_label": "急殺型",
+     "early_type_label": "盤中過前高",
+     "neckline_price": 48.95,
+     "pinned": false
+    }
+   ]
+  },
+  {
+   "stock_id": "3661",
+   "name": "世芯-KY",
+   "industry": "電子工業",
+   "reasons": [
+    "neckline_confirmed"
+   ],
+   "reason_labels": [
+    "頸線當日進場"
+   ],
+   "status": "今日進場",
+   "current_price": 3855.0,
+   "signal_date": "2026-12-29",
+   "volume": 2464.0,
+   "vol_20d_avg": 4305.75,
+   "sources": [
+    {
+     "stock_id": "3661",
+     "name": "世芯-KY",
+     "industry": "電子工業",
+     "entry_date": "2026-12-29",
+     "expire_date": "2027-01-12",
+     "days_remaining": 11,
+     "entry_price": 3855.0,
+     "current_price": 3855.0,
+     "pnl_pct": 0.0,
+     "entry_type_label": "急殺型",
+     "early_type_label": null,
+     "neckline_price": 3825.0,
+     "pinned": false
+    }
+   ]
+  },
+  {
+   "stock_id": "3701",
+   "name": "大眾控",
+   "industry": "電子工業",
+   "reasons": [
+    "neckline_confirmed"
+   ],
+   "reason_labels": [
+    "頸線當日進場"
+   ],
+   "status": "今日進場",
+   "current_price": 48.7,
+   "signal_date": "2026-12-29",
+   "volume": 2869.0,
+   "vol_20d_avg": 10499.0,
+   "sources": [
+    {
+     "stock_id": "3701",
+     "name": "大眾控",
+     "industry": "電子工業",
+     "entry_date": "2026-12-29",
+     "expire_date": "2027-01-12",
+     "days_remaining": 11,
+     "entry_price": 48.7,
+     "current_price": 48.7,
+     "pnl_pct": 0.0,
+     "entry_type_label": "急殺型",
+     "early_type_label": "盤中過前高",
+     "neckline_price": 46.45,
+     "pinned": false
+    }
+   ]
+  },
+  {
+   "stock_id": "4577",
+   "name": "達航科技",
+   "industry": "其他電子類",
+   "reasons": [
+    "neckline_confirmed"
+   ],
+   "reason_labels": [
+    "頸線當日進場"
+   ],
+   "status": "今日進場",
+   "current_price": 83.8,
+   "signal_date": "2026-12-29",
+   "volume": 445.0,
+   "vol_20d_avg": 1083.75,
+   "sources": [
+    {
+     "stock_id": "4577",
+     "name": "達航科技",
+     "industry": "其他電子類",
+     "entry_date": "2026-12-29",
+     "expire_date": "2027-01-12",
+     "days_remaining": 11,
+     "entry_price": 83.8,
+     "current_price": 83.8,
+     "pnl_pct": 0.0,
+     "entry_type_label": "急殺型",
+     "early_type_label": "盤中過前高",
+     "neckline_price": 82.7,
+     "pinned": false
+    }
+   ]
+  },
+  {
+   "stock_id": "6150",
+   "name": "撼訊",
+   "industry": "電腦及週邊設備業",
+   "reasons": [
+    "neckline_confirmed"
+   ],
+   "reason_labels": [
+    "頸線當日進場"
+   ],
+   "status": "今日進場",
+   "current_price": 82.0,
+   "signal_date": "2026-12-29",
+   "volume": 1300.0,
+   "vol_20d_avg": 4920.0,
+   "sources": [
+    {
+     "stock_id": "6150",
+     "name": "撼訊",
+     "industry": "電腦及週邊設備業",
+     "entry_date": "2026-12-29",
+     "expire_date": "2027-01-12",
+     "days_remaining": 11,
+     "entry_price": 82.0,
+     "current_price": 82.0,
+     "pnl_pct": 0.0,
+     "entry_type_label": "緩降型",
+     "early_type_label": "盤中過前高",
+     "neckline_price": 78.0,
+     "pinned": false
+    }
+   ]
+  },
+  {
+   "stock_id": "6187",
+   "name": "萬潤",
+   "industry": "其他電子類",
+   "reasons": [
+    "neckline_confirmed"
+   ],
+   "reason_labels": [
+    "頸線當日進場"
+   ],
+   "status": "今日進場",
+   "current_price": 639.0,
+   "signal_date": "2026-12-29",
+   "volume": 1295.0,
+   "vol_20d_avg": 2083.75,
+   "sources": [
+    {
+     "stock_id": "6187",
+     "name": "萬潤",
+     "industry": "其他電子類",
+     "entry_date": "2026-12-29",
+     "expire_date": "2027-01-12",
+     "days_remaining": 11,
+     "entry_price": 639.0,
+     "current_price": 639.0,
+     "pnl_pct": 0.0,
+     "entry_type_label": "急殺型",
+     "early_type_label": "盤中過前高",
+     "neckline_price": 610.0,
+     "pinned": false
+    }
+   ]
+  },
+  {
+   "stock_id": "6218",
+   "name": "豪勉",
+   "industry": "通信網路業",
+   "reasons": [
+    "neckline_confirmed"
+   ],
+   "reason_labels": [
+    "頸線當日進場"
+   ],
+   "status": "今日進場",
+   "current_price": 32.35,
+   "signal_date": "2026-12-29",
+   "volume": 893.0,
+   "vol_20d_avg": 1579.65,
+   "sources": [
+    {
+     "stock_id": "6218",
+     "name": "豪勉",
+     "industry": "通信網路業",
+     "entry_date": "2026-12-29",
+     "expire_date": "2027-01-12",
+     "days_remaining": 11,
+     "entry_price": 30.35,
+     "current_price": 32.35,
+     "pnl_pct": 6.59,
+     "entry_type_label": "緩降型",
+     "early_type_label": "盤中過前高",
+     "neckline_price": 28.2,
+     "pinned": false
+    }
+   ]
+  },
+  {
+   "stock_id": "6221",
+   "name": "晉泰",
+   "industry": "資訊服務業",
+   "reasons": [
+    "neckline_confirmed"
+   ],
+   "reason_labels": [
+    "頸線當日進場"
+   ],
+   "status": "今日進場",
+   "current_price": 42.2,
+   "signal_date": "2026-12-29",
+   "volume": 6298.0,
+   "vol_20d_avg": 9025.2,
+   "sources": [
+    {
+     "stock_id": "6221",
+     "name": "晉泰",
+     "industry": "資訊服務業",
+     "entry_date": "2026-12-29",
+     "expire_date": "2027-01-12",
+     "days_remaining": 11,
+     "entry_price": 41.85,
+     "current_price": 42.2,
+     "pnl_pct": 0.84,
+     "entry_type_label": "緩降型",
+     "early_type_label": "盤中過前高",
+     "neckline_price": 37.8,
+     "pinned": false
+    }
+   ]
+  },
+  {
+   "stock_id": "6285",
+   "name": "啟碁",
+   "industry": "通信網路業",
+   "reasons": [
+    "neckline_confirmed"
+   ],
+   "reason_labels": [
+    "頸線當日進場"
+   ],
+   "status": "今日進場",
+   "current_price": 265.0,
+   "signal_date": "2026-12-29",
+   "volume": 22789.0,
+   "vol_20d_avg": 31045.85,
+   "sources": [
+    {
+     "stock_id": "6285",
+     "name": "啟碁",
+     "industry": "通信網路業",
+     "entry_date": "2026-12-29",
+     "expire_date": "2027-01-12",
+     "days_remaining": 11,
+     "entry_price": 265.0,
+     "current_price": 265.0,
+     "pnl_pct": 0.0,
+     "entry_type_label": "急殺型",
+     "early_type_label": null,
+     "neckline_price": 264.0,
+     "pinned": false
+    }
+   ]
+  },
+  {
+   "stock_id": "6446",
+   "name": "藥華藥",
+   "industry": "生技醫療業",
+   "reasons": [
+    "neckline_confirmed"
+   ],
+   "reason_labels": [
+    "頸線當日進場"
+   ],
+   "status": "今日進場",
+   "current_price": 1460.0,
+   "signal_date": "2026-12-29",
+   "volume": 1979.0,
+   "vol_20d_avg": 3015.6,
+   "sources": [
+    {
+     "stock_id": "6446",
+     "name": "藥華藥",
+     "industry": "生技醫療業",
+     "entry_date": "2026-12-29",
+     "expire_date": "2027-01-12",
+     "days_remaining": 11,
+     "entry_price": 1460.0,
+     "current_price": 1460.0,
+     "pnl_pct": 0.0,
+     "entry_type_label": "急殺型",
+     "early_type_label": null,
+     "neckline_price": 1450.0,
+     "pinned": false
+    }
+   ]
+  },
+  {
+   "stock_id": "6548",
+   "name": "長科*",
+   "industry": "半導體業",
+   "reasons": [
+    "neckline_confirmed"
+   ],
+   "reason_labels": [
+    "頸線當日進場"
+   ],
+   "status": "今日進場",
+   "current_price": 53.3,
+   "signal_date": "2026-12-29",
+   "volume": 3831.0,
+   "vol_20d_avg": 2092.8,
+   "sources": [
+    {
+     "stock_id": "6548",
+     "name": "長科*",
+     "industry": "半導體業",
+     "entry_date": "2026-12-29",
+     "expire_date": "2027-01-12",
+     "days_remaining": 11,
+     "entry_price": 52.4,
+     "current_price": 53.3,
+     "pnl_pct": 1.72,
+     "entry_type_label": "緩降型",
+     "early_type_label": "盤中過前高",
+     "neckline_price": 49.52,
+     "pinned": false
+    }
+   ]
+  },
+  {
+   "stock_id": "8050",
+   "name": "廣積",
+   "industry": "櫃電腦",
+   "reasons": [
+    "resonance"
+   ],
+   "reason_labels": [
+    "三池共振"
+   ],
+   "status": "三池共振",
+   "current_price": 78.5,
+   "signal_date": "2026-12-28",
+   "volume": 23199.0,
+   "vol_20d_avg": 7802.3,
+   "sources": [
     {
      "stock_id": "8050",
      "name": "廣積",
@@ -59,185 +576,31 @@
       "趨勢": {
        "entry_date": "2026-12-26",
        "entry_price": 69.0,
-       "current_price": 73.3,
-       "pnl_pct": 6.23,
+       "current_price": 78.5,
+       "pnl_pct": 13.77,
        "expire_date": "2027-01-09",
-       "days_remaining": 12
+       "days_remaining": 11
       },
       "突破": {
        "entry_date": "2026-12-28",
        "entry_price": 73.3,
-       "current_price": 73.3,
-       "pnl_pct": 0.0,
+       "current_price": 78.5,
+       "pnl_pct": 7.09,
        "expire_date": "2027-01-11",
-       "days_remaining": 11
+       "days_remaining": 10
       },
       "頸線": {
        "entry_date": "2026-12-28",
        "entry_price": 73.3,
-       "current_price": 73.3,
-       "pnl_pct": 0.0,
+       "current_price": 78.5,
+       "pnl_pct": 7.09,
        "expire_date": "2027-01-11",
-       "days_remaining": 11
+       "days_remaining": 10
       }
      },
-     "current_price": 73.3,
+     "current_price": 78.5,
      "resonance_date": "2026-12-28",
      "first_entry_date": "2026-12-26",
-     "pool_names": "趨勢 / 突破 / 頸線",
-     "workbench_filter": "新鮮共振且結構未破"
-    }
-   ]
-  },
-  {
-   "stock_id": "3022",
-   "name": "威強電",
-   "industry": "電子工業",
-   "reasons": [
-    "neckline_confirmed"
-   ],
-   "reason_labels": [
-    "頸線當日進場"
-   ],
-   "status": "今日進場",
-   "current_price": 94.3,
-   "signal_date": "2026-12-28",
-   "volume": 3588.0,
-   "vol_20d_avg": 3071.65,
-   "sources": [
-    {
-     "stock_id": "3022",
-     "name": "威強電",
-     "industry": "電子工業",
-     "entry_date": "2026-12-28",
-     "expire_date": "2027-01-11",
-     "days_remaining": 11,
-     "entry_price": 94.3,
-     "current_price": 94.3,
-     "pnl_pct": 0.0,
-     "entry_type_label": "緩降型",
-     "early_type_label": null,
-     "neckline_price": 91.8,
-     "pinned": false
-    }
-   ]
-  },
-  {
-   "stock_id": "3374",
-   "name": "精材",
-   "industry": "半導體業",
-   "reasons": [
-    "neckline_confirmed"
-   ],
-   "reason_labels": [
-    "頸線當日進場"
-   ],
-   "status": "今日進場",
-   "current_price": 242.0,
-   "signal_date": "2026-12-28",
-   "volume": 3354.0,
-   "vol_20d_avg": 9538.75,
-   "sources": [
-    {
-     "stock_id": "3374",
-     "name": "精材",
-     "industry": "半導體業",
-     "entry_date": "2026-12-28",
-     "expire_date": "2027-01-11",
-     "days_remaining": 11,
-     "entry_price": 242.0,
-     "current_price": 242.0,
-     "pnl_pct": 0.0,
-     "entry_type_label": "緩降型",
-     "early_type_label": null,
-     "neckline_price": 231.0,
-     "pinned": false
-    }
-   ]
-  },
-  {
-   "stock_id": "6743",
-   "name": "安普新",
-   "industry": "其他電子業",
-   "reasons": [
-    "neckline_confirmed"
-   ],
-   "reason_labels": [
-    "頸線當日進場"
-   ],
-   "status": "今日進場",
-   "current_price": 32.75,
-   "signal_date": "2026-12-28",
-   "volume": 981.0,
-   "vol_20d_avg": 1205.05,
-   "sources": [
-    {
-     "stock_id": "6743",
-     "name": "安普新",
-     "industry": "其他電子業",
-     "entry_date": "2026-12-28",
-     "expire_date": "2027-01-11",
-     "days_remaining": 11,
-     "entry_price": 32.75,
-     "current_price": 32.75,
-     "pnl_pct": 0.0,
-     "entry_type_label": "急殺型",
-     "early_type_label": "盤中過前高",
-     "neckline_price": 31.7,
-     "pinned": false
-    }
-   ]
-  },
-  {
-   "stock_id": "6416",
-   "name": "瑞祺電通",
-   "industry": "通信",
-   "reasons": [
-    "resonance"
-   ],
-   "reason_labels": [
-    "三池共振"
-   ],
-   "status": "三池共振",
-   "current_price": 194.5,
-   "signal_date": "2026-12-22",
-   "volume": 18931.0,
-   "vol_20d_avg": 7586.45,
-   "sources": [
-    {
-     "stock_id": "6416",
-     "name": "瑞祺電通",
-     "industry": "通信",
-     "level": 3,
-     "pools": {
-      "趨勢": {
-       "entry_date": "2026-12-19",
-       "entry_price": 159.5,
-       "current_price": 194.5,
-       "pnl_pct": 21.94,
-       "expire_date": "2027-01-02",
-       "days_remaining": 5
-      },
-      "突破": {
-       "entry_date": "2026-12-22",
-       "entry_price": 168.5,
-       "current_price": 194.5,
-       "pnl_pct": 15.43,
-       "expire_date": "2027-01-05",
-       "days_remaining": 7
-      },
-      "頸線": {
-       "entry_date": "2026-12-14",
-       "entry_price": 133.0,
-       "current_price": 194.5,
-       "pnl_pct": 46.24,
-       "expire_date": "2026-12-28",
-       "days_remaining": 1
-      }
-     },
-     "current_price": 194.5,
-     "resonance_date": "2026-12-22",
-     "first_entry_date": "2026-12-14",
      "pool_names": "趨勢 / 突破 / 頸線",
      "workbench_filter": "新鮮共振且結構未破"
     }
@@ -254,9 +617,9 @@
     "趨勢大戶45-65"
    ],
    "status": "趨勢45-65",
-   "current_price": 57.6,
-   "signal_date": "2026-12-28",
-   "volume": 4753.0,
+   "current_price": 58.2,
+   "signal_date": "2026-12-29",
+   "volume": 3468.0,
    "vol_20d_avg": 11509.0,
    "sources": [
     {
@@ -294,12 +657,12 @@
       "big_holder_trend"
      ],
      "price_date": "2026-12-24",
-     "close": 57.6,
+     "close": 58.2,
      "entry_date": "2026-12-24",
      "entry_close": 58.4,
-     "latest_price_date": "2026-12-28",
-     "latest_close": 57.6,
-     "since_entry_pct": -1.37,
+     "latest_price_date": "2026-12-29",
+     "latest_close": 58.2,
+     "since_entry_pct": -0.34,
      "ema20": 56.84,
      "ema60": 52.05,
      "ema120": 47.58,
