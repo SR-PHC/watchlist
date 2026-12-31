@@ -1,6 +1,6 @@
 {
   "strategy_id": "momentum_candidates",
-  "updated": "2026-12-30T16:47:09+08:00",
+  "updated": "2026-12-31T16:47:13+08:00",
   "model": {
     "version": "pattern_score_only_v1",
     "sources": [
@@ -14,14 +14,14 @@
     "liquidity_rule": "vol_20d_avg > 3000"
   },
   "summary": {
-    "total": 22,
-    "pre_filter_total": 41,
-    "liquidity_filtered": 19,
+    "total": 21,
+    "pre_filter_total": 49,
+    "liquidity_filtered": 28,
     "liquidity_rule": "vol_20d_avg > 3000",
-    "focus": 5,
-    "pattern_watch": 5,
-    "pattern_observe": 9,
-    "pattern_extended": 8,
+    "focus": 4,
+    "pattern_watch": 3,
+    "pattern_observe": 11,
+    "pattern_extended": 7,
     "pattern_broken": 0
   },
   "focus_results": [
@@ -30,9 +30,9 @@
       "name": "聯華",
       "industry": "食品",
       "market": "",
-      "close": 43.5,
+      "close": 43.55,
       "entry_price": 41.9,
-      "current_price": 43.5,
+      "current_price": 43.55,
       "sources": [
         "chips"
       ],
@@ -42,7 +42,7 @@
       "metrics": {
         "market_cap": 410.3,
         "bbw": 6.68,
-        "week_chg_pct": 3.45,
+        "week_chg_pct": 3.81,
         "big_pct_1000": 64.21,
         "big_pct_400": 67.24,
         "deviation": 2.77,
@@ -74,160 +74,36 @@
       "score_model": "pattern_score_only_v1"
     },
     {
-      "stock_id": "2609",
-      "name": "陽明",
-      "industry": "航運",
+      "stock_id": "2851",
+      "name": "中再保",
+      "industry": "金融",
       "market": "",
-      "close": 62.5,
-      "entry_price": 60.4,
-      "current_price": 62.5,
+      "close": 47.3,
+      "entry_price": 46.1,
+      "current_price": 47.3,
       "sources": [
-        "chips",
-        "big_holder_trend",
-        "volume_signal"
+        "chips"
       ],
       "tags": [
-        "持續成長",
-        "400張4週連增"
+        "持續成長"
       ],
       "metrics": {
-        "market_cap": 220.6,
-        "bbw": 11.67,
-        "week_chg_pct": 2.9,
-        "big_pct_1000": 65.02,
-        "big_pct_400": 68.2,
-        "deviation": 5.49,
-        "vol_20d_avg": 10878.0,
-        "max_gain_60d": 22.64,
-        "pullback_from_60d_high_pct": -7.08,
-        "since_entry_pct": 3.48,
-        "today_vol_ratio": 1.58,
-        "vol_today": 18283.0,
-        "vol_10d_avg": 11552.0
+        "market_cap": 105.1,
+        "bbw": 10.77,
+        "week_chg_pct": 7.5,
+        "big_pct_1000": 67.56,
+        "big_pct_400": 72.91,
+        "deviation": 7.44,
+        "vol_20d_avg": 5079.0
       },
-      "source_count": 3,
+      "source_count": 1,
       "pattern_state": "值得看圖",
-      "pattern_score": 67.8,
+      "pattern_score": 65.8,
       "pattern_subs": {
         "結構": 22,
         "型態": 19.8,
-        "量價": 11,
-        "位置": 9,
-        "籌碼": 6
-      },
-      "pattern_tags": [
-        "均線多頭",
-        "W底突破頸線",
-        "量縮整理",
-        "大戶上升"
-      ],
-      "patterns": [
-        "w_bottom_breakout"
-      ],
-      "key_level": 58.9,
-      "invalidation": 57.13,
-      "pattern_confidence": 0.9,
-      "focus_candidate": true,
-      "score": 67.8,
-      "score_model": "pattern_score_only_v1"
-    },
-    {
-      "stock_id": "2412",
-      "name": "中華電",
-      "industry": "通信網路業",
-      "market": "TWSE",
-      "close": 175.0,
-      "entry_price": 175.0,
-      "current_price": 175.0,
-      "sources": [
-        "right_top"
-      ],
-      "tags": [
-        "動能突破",
-        "日線啟動",
-        "低乖離"
-      ],
-      "metrics": {
-        "vol_20d_avg": 13663.2,
-        "daily_vol_today": 14572.0,
-        "daily_vol_5d_avg": 8913.4,
-        "daily_vol_ratio": 1.6,
-        "vol_ratio": 0.5,
-        "change_pct": 2.94,
-        "big_pct_1000": 79.01,
-        "big_pct_400": 80.86,
-        "breakout_key_level": 173.5,
-        "breakout_distance_pct": 0.86
-      },
-      "breakout_stage": "confirmed_breakout",
-      "breakout_stage_label": "突破確認",
-      "breakout_key_level": 173.5,
-      "breakout_distance_pct": 0.86,
-      "signal_types": [
-        "momentum"
-      ],
-      "is_pre_breakout": false,
-      "is_consolidation_breakout": false,
-      "is_momentum_breakout": true,
-      "is_price_breakout": false,
-      "source_count": 1,
-      "pattern_state": "值得看圖",
-      "pattern_score": 67,
-      "pattern_subs": {
-        "結構": 22,
-        "型態": 25,
         "量價": 5,
         "位置": 15,
-        "籌碼": 0
-      },
-      "pattern_tags": [
-        "均線多頭",
-        "長盤突破首日",
-        "頸線回測",
-        "量縮整理"
-      ],
-      "patterns": [
-        "long_consolidation_breakout",
-        "w_bottom_retest"
-      ],
-      "key_level": 170.5,
-      "invalidation": 165.38,
-      "pattern_confidence": 1.0,
-      "focus_candidate": true,
-      "score": 67,
-      "score_model": "pattern_score_only_v1"
-    },
-    {
-      "stock_id": "6221",
-      "name": "晉泰",
-      "industry": "櫃資服",
-      "market": "",
-      "close": 43.85,
-      "entry_price": 41.7,
-      "current_price": 43.85,
-      "sources": [
-        "big_holder_trend"
-      ],
-      "tags": [
-        "千張4週連增"
-      ],
-      "metrics": {
-        "week_chg_pct": -17.75,
-        "big_pct_1000": 73.75,
-        "big_pct_400": 75.98,
-        "max_gain_60d": 70.99,
-        "pullback_from_60d_high_pct": -17.75,
-        "vol_20d_avg": 8808.0,
-        "since_entry_pct": 5.16
-      },
-      "source_count": 1,
-      "pattern_state": "值得看圖",
-      "pattern_score": 57.8,
-      "pattern_subs": {
-        "結構": 21,
-        "型態": 19.8,
-        "量價": 0,
-        "位置": 13,
         "籌碼": 4
       },
       "pattern_tags": [
@@ -238,11 +114,11 @@
       "patterns": [
         "w_bottom_breakout"
       ],
-      "key_level": 43.2,
-      "invalidation": 41.9,
+      "key_level": 45.8,
+      "invalidation": 44.43,
       "pattern_confidence": 0.9,
       "focus_candidate": true,
-      "score": 57.8,
+      "score": 65.8,
       "score_model": "pattern_score_only_v1"
     },
     {
@@ -250,33 +126,32 @@
       "name": "藥華藥",
       "industry": "生技醫療業",
       "market": "TPEX",
-      "close": 1425.0,
-      "entry_price": 1425.0,
-      "current_price": 1425.0,
+      "close": 1445.0,
+      "entry_price": 1445.0,
+      "current_price": 1445.0,
       "sources": [
         "right_top"
       ],
       "tags": [
         "準突破",
-        "接近60日高",
-        "量能升溫"
+        "接近60日高"
       ],
       "metrics": {
-        "vol_20d_avg": 3019.9,
-        "price_vol_ratio": 1.7,
-        "vol_ratio": 0.5,
-        "change_pct": -1.04,
+        "vol_20d_avg": 3024.8,
+        "price_vol_ratio": 1.1,
+        "vol_ratio": 0.7,
+        "change_pct": 0.35,
         "big_pct_1000": 43.01,
         "big_pct_400": 57.88,
         "breakout_key_level": 1460.0,
-        "breakout_distance_pct": -2.4,
+        "breakout_distance_pct": -1.03,
         "pre_breakout_key_level": 1460.0,
-        "pre_breakout_distance_pct": -2.4
+        "pre_breakout_distance_pct": -1.03
       },
       "breakout_stage": "pre_breakout",
       "breakout_stage_label": "準突破",
       "breakout_key_level": 1460.0,
-      "breakout_distance_pct": -2.4,
+      "breakout_distance_pct": -1.03,
       "signal_types": [
         "pre_price"
       ],
@@ -307,6 +182,69 @@
       "focus_candidate": true,
       "score": 55.8,
       "score_model": "pattern_score_only_v1"
+    },
+    {
+      "stock_id": "8234",
+      "name": "新漢",
+      "industry": "電腦及週邊設備業",
+      "market": "TPEX",
+      "close": 82.9,
+      "entry_price": 82.9,
+      "current_price": 82.9,
+      "sources": [
+        "right_top"
+      ],
+      "tags": [
+        "準突破",
+        "接近60日高",
+        "量能升溫"
+      ],
+      "metrics": {
+        "vol_20d_avg": 8716.7,
+        "price_vol_ratio": 1.4,
+        "vol_ratio": 5.7,
+        "change_pct": -0.12,
+        "big_pct_1000": 49.18,
+        "big_pct_400": 57.05,
+        "breakout_key_level": 83.3,
+        "breakout_distance_pct": -0.48,
+        "pre_breakout_key_level": 83.3,
+        "pre_breakout_distance_pct": -0.48
+      },
+      "breakout_stage": "pre_breakout",
+      "breakout_stage_label": "準突破",
+      "breakout_key_level": 83.3,
+      "breakout_distance_pct": -0.48,
+      "signal_types": [
+        "pre_price"
+      ],
+      "is_pre_breakout": true,
+      "is_consolidation_breakout": false,
+      "is_momentum_breakout": false,
+      "is_price_breakout": false,
+      "source_count": 1,
+      "pattern_state": "先觀察",
+      "pattern_score": 54.8,
+      "pattern_subs": {
+        "結構": 27,
+        "型態": 19.8,
+        "量價": 5,
+        "位置": 3,
+        "籌碼": 0
+      },
+      "pattern_tags": [
+        "均線多頭",
+        "W底突破頸線"
+      ],
+      "patterns": [
+        "w_bottom_breakout"
+      ],
+      "key_level": 69.0,
+      "invalidation": 66.93,
+      "pattern_confidence": 0.9,
+      "focus_candidate": true,
+      "score": 54.8,
+      "score_model": "pattern_score_only_v1"
     }
   ],
   "results": [
@@ -315,9 +253,9 @@
       "name": "聯華",
       "industry": "食品",
       "market": "",
-      "close": 43.5,
+      "close": 43.55,
       "entry_price": 41.9,
-      "current_price": 43.5,
+      "current_price": 43.55,
       "sources": [
         "chips"
       ],
@@ -327,7 +265,7 @@
       "metrics": {
         "market_cap": 410.3,
         "bbw": 6.68,
-        "week_chg_pct": 3.45,
+        "week_chg_pct": 3.81,
         "big_pct_1000": 64.21,
         "big_pct_400": 67.24,
         "deviation": 2.77,
@@ -359,160 +297,36 @@
       "score_model": "pattern_score_only_v1"
     },
     {
-      "stock_id": "2609",
-      "name": "陽明",
-      "industry": "航運",
+      "stock_id": "2851",
+      "name": "中再保",
+      "industry": "金融",
       "market": "",
-      "close": 62.5,
-      "entry_price": 60.4,
-      "current_price": 62.5,
+      "close": 47.3,
+      "entry_price": 46.1,
+      "current_price": 47.3,
       "sources": [
-        "chips",
-        "big_holder_trend",
-        "volume_signal"
+        "chips"
       ],
       "tags": [
-        "持續成長",
-        "400張4週連增"
+        "持續成長"
       ],
       "metrics": {
-        "market_cap": 220.6,
-        "bbw": 11.67,
-        "week_chg_pct": 2.9,
-        "big_pct_1000": 65.02,
-        "big_pct_400": 68.2,
-        "deviation": 5.49,
-        "vol_20d_avg": 10878.0,
-        "max_gain_60d": 22.64,
-        "pullback_from_60d_high_pct": -7.08,
-        "since_entry_pct": 3.48,
-        "today_vol_ratio": 1.58,
-        "vol_today": 18283.0,
-        "vol_10d_avg": 11552.0
+        "market_cap": 105.1,
+        "bbw": 10.77,
+        "week_chg_pct": 7.5,
+        "big_pct_1000": 67.56,
+        "big_pct_400": 72.91,
+        "deviation": 7.44,
+        "vol_20d_avg": 5079.0
       },
-      "source_count": 3,
+      "source_count": 1,
       "pattern_state": "值得看圖",
-      "pattern_score": 67.8,
+      "pattern_score": 65.8,
       "pattern_subs": {
         "結構": 22,
         "型態": 19.8,
-        "量價": 11,
-        "位置": 9,
-        "籌碼": 6
-      },
-      "pattern_tags": [
-        "均線多頭",
-        "W底突破頸線",
-        "量縮整理",
-        "大戶上升"
-      ],
-      "patterns": [
-        "w_bottom_breakout"
-      ],
-      "key_level": 58.9,
-      "invalidation": 57.13,
-      "pattern_confidence": 0.9,
-      "focus_candidate": true,
-      "score": 67.8,
-      "score_model": "pattern_score_only_v1"
-    },
-    {
-      "stock_id": "2412",
-      "name": "中華電",
-      "industry": "通信網路業",
-      "market": "TWSE",
-      "close": 175.0,
-      "entry_price": 175.0,
-      "current_price": 175.0,
-      "sources": [
-        "right_top"
-      ],
-      "tags": [
-        "動能突破",
-        "日線啟動",
-        "低乖離"
-      ],
-      "metrics": {
-        "vol_20d_avg": 13663.2,
-        "daily_vol_today": 14572.0,
-        "daily_vol_5d_avg": 8913.4,
-        "daily_vol_ratio": 1.6,
-        "vol_ratio": 0.5,
-        "change_pct": 2.94,
-        "big_pct_1000": 79.01,
-        "big_pct_400": 80.86,
-        "breakout_key_level": 173.5,
-        "breakout_distance_pct": 0.86
-      },
-      "breakout_stage": "confirmed_breakout",
-      "breakout_stage_label": "突破確認",
-      "breakout_key_level": 173.5,
-      "breakout_distance_pct": 0.86,
-      "signal_types": [
-        "momentum"
-      ],
-      "is_pre_breakout": false,
-      "is_consolidation_breakout": false,
-      "is_momentum_breakout": true,
-      "is_price_breakout": false,
-      "source_count": 1,
-      "pattern_state": "值得看圖",
-      "pattern_score": 67,
-      "pattern_subs": {
-        "結構": 22,
-        "型態": 25,
         "量價": 5,
         "位置": 15,
-        "籌碼": 0
-      },
-      "pattern_tags": [
-        "均線多頭",
-        "長盤突破首日",
-        "頸線回測",
-        "量縮整理"
-      ],
-      "patterns": [
-        "long_consolidation_breakout",
-        "w_bottom_retest"
-      ],
-      "key_level": 170.5,
-      "invalidation": 165.38,
-      "pattern_confidence": 1.0,
-      "focus_candidate": true,
-      "score": 67,
-      "score_model": "pattern_score_only_v1"
-    },
-    {
-      "stock_id": "6221",
-      "name": "晉泰",
-      "industry": "櫃資服",
-      "market": "",
-      "close": 43.85,
-      "entry_price": 41.7,
-      "current_price": 43.85,
-      "sources": [
-        "big_holder_trend"
-      ],
-      "tags": [
-        "千張4週連增"
-      ],
-      "metrics": {
-        "week_chg_pct": -17.75,
-        "big_pct_1000": 73.75,
-        "big_pct_400": 75.98,
-        "max_gain_60d": 70.99,
-        "pullback_from_60d_high_pct": -17.75,
-        "vol_20d_avg": 8808.0,
-        "since_entry_pct": 5.16
-      },
-      "source_count": 1,
-      "pattern_state": "值得看圖",
-      "pattern_score": 57.8,
-      "pattern_subs": {
-        "結構": 21,
-        "型態": 19.8,
-        "量價": 0,
-        "位置": 13,
         "籌碼": 4
       },
       "pattern_tags": [
@@ -523,11 +337,11 @@
       "patterns": [
         "w_bottom_breakout"
       ],
-      "key_level": 43.2,
-      "invalidation": 41.9,
+      "key_level": 45.8,
+      "invalidation": 44.43,
       "pattern_confidence": 0.9,
       "focus_candidate": true,
-      "score": 57.8,
+      "score": 65.8,
       "score_model": "pattern_score_only_v1"
     },
     {
@@ -535,33 +349,32 @@
       "name": "藥華藥",
       "industry": "生技醫療業",
       "market": "TPEX",
-      "close": 1425.0,
-      "entry_price": 1425.0,
-      "current_price": 1425.0,
+      "close": 1445.0,
+      "entry_price": 1445.0,
+      "current_price": 1445.0,
       "sources": [
         "right_top"
       ],
       "tags": [
         "準突破",
-        "接近60日高",
-        "量能升溫"
+        "接近60日高"
       ],
       "metrics": {
-        "vol_20d_avg": 3019.9,
-        "price_vol_ratio": 1.7,
-        "vol_ratio": 0.5,
-        "change_pct": -1.04,
+        "vol_20d_avg": 3024.8,
+        "price_vol_ratio": 1.1,
+        "vol_ratio": 0.7,
+        "change_pct": 0.35,
         "big_pct_1000": 43.01,
         "big_pct_400": 57.88,
         "breakout_key_level": 1460.0,
-        "breakout_distance_pct": -2.4,
+        "breakout_distance_pct": -1.03,
         "pre_breakout_key_level": 1460.0,
-        "pre_breakout_distance_pct": -2.4
+        "pre_breakout_distance_pct": -1.03
       },
       "breakout_stage": "pre_breakout",
       "breakout_stage_label": "準突破",
       "breakout_key_level": 1460.0,
-      "breakout_distance_pct": -2.4,
+      "breakout_distance_pct": -1.03,
       "signal_types": [
         "pre_price"
       ],
@@ -643,62 +456,127 @@
       "score_model": "pattern_score_only_v1"
     },
     {
-      "stock_id": "2049",
-      "name": "上銀",
-      "industry": "電機",
-      "market": "",
-      "close": 386.0,
-      "entry_price": 394.5,
-      "current_price": 386.0,
+      "stock_id": "8234",
+      "name": "新漢",
+      "industry": "電腦及週邊設備業",
+      "market": "TPEX",
+      "close": 82.9,
+      "entry_price": 82.9,
+      "current_price": 82.9,
       "sources": [
-        "big_holder_trend"
+        "right_top"
       ],
       "tags": [
-        "千張單週激增",
-        "400張單週激增"
+        "準突破",
+        "接近60日高",
+        "量能升溫"
       ],
       "metrics": {
-        "week_chg_pct": 23.09,
-        "big_pct_1000": 61.63,
-        "big_pct_400": 72.1,
-        "max_gain_60d": 69.48,
-        "pullback_from_60d_high_pct": -4.01,
-        "vol_20d_avg": 10488.0,
-        "since_entry_pct": -2.15
+        "vol_20d_avg": 8716.7,
+        "price_vol_ratio": 1.4,
+        "vol_ratio": 5.7,
+        "change_pct": -0.12,
+        "big_pct_1000": 49.18,
+        "big_pct_400": 57.05,
+        "breakout_key_level": 83.3,
+        "breakout_distance_pct": -0.48,
+        "pre_breakout_key_level": 83.3,
+        "pre_breakout_distance_pct": -0.48
       },
+      "breakout_stage": "pre_breakout",
+      "breakout_stage_label": "準突破",
+      "breakout_key_level": 83.3,
+      "breakout_distance_pct": -0.48,
+      "signal_types": [
+        "pre_price"
+      ],
+      "is_pre_breakout": true,
+      "is_consolidation_breakout": false,
+      "is_momentum_breakout": false,
+      "is_price_breakout": false,
       "source_count": 1,
       "pattern_state": "先觀察",
-      "pattern_score": 53.8,
+      "pattern_score": 54.8,
       "pattern_subs": {
-        "結構": 22,
+        "結構": 27,
         "型態": 19.8,
         "量價": 5,
         "位置": 3,
-        "籌碼": 4
+        "籌碼": 0
       },
       "pattern_tags": [
         "均線多頭",
-        "W底突破頸線",
-        "大戶上升"
+        "W底突破頸線"
       ],
       "patterns": [
         "w_bottom_breakout"
       ],
-      "key_level": 335.5,
-      "invalidation": 325.44,
+      "key_level": 69.0,
+      "invalidation": 66.93,
       "pattern_confidence": 0.9,
-      "focus_candidate": false,
-      "score": 53.8,
+      "focus_candidate": true,
+      "score": 54.8,
       "score_model": "pattern_score_only_v1"
     },
     {
-      "stock_id": "8415",
-      "name": "大國鋼",
-      "industry": "櫃鋼鐵",
+      "stock_id": "2609",
+      "name": "陽明",
+      "industry": "航運",
       "market": "",
-      "close": 50.9,
-      "entry_price": 53.0,
-      "current_price": 50.9,
+      "close": 62.7,
+      "entry_price": 60.4,
+      "current_price": 62.7,
+      "sources": [
+        "chips",
+        "big_holder_trend"
+      ],
+      "tags": [
+        "持續成長",
+        "400張4週連增"
+      ],
+      "metrics": {
+        "market_cap": 220.6,
+        "bbw": 11.67,
+        "week_chg_pct": 2.9,
+        "big_pct_1000": 65.02,
+        "big_pct_400": 68.2,
+        "deviation": 5.49,
+        "vol_20d_avg": 10878.0,
+        "max_gain_60d": 22.64,
+        "pullback_from_60d_high_pct": -7.08,
+        "since_entry_pct": 3.81
+      },
+      "source_count": 2,
+      "pattern_state": "先觀察",
+      "pattern_score": 51.0,
+      "pattern_subs": {
+        "結構": 27,
+        "型態": 0.0,
+        "量價": 10,
+        "位置": 9,
+        "籌碼": 5
+      },
+      "pattern_tags": [
+        "均線多頭",
+        "量縮整理",
+        "大戶上升"
+      ],
+      "patterns": [],
+      "key_level": null,
+      "invalidation": null,
+      "pattern_confidence": 1.0,
+      "focus_candidate": false,
+      "score": 51.0,
+      "score_model": "pattern_score_only_v1"
+    },
+    {
+      "stock_id": "9933",
+      "name": "中鼎",
+      "industry": "其他",
+      "market": "",
+      "close": 59.5,
+      "entry_price": 58.4,
+      "current_price": 59.5,
       "sources": [
         "big_holder_trend"
       ],
@@ -706,13 +584,13 @@
         "400張4週連增"
       ],
       "metrics": {
-        "week_chg_pct": -1.12,
-        "big_pct_1000": 90.67,
-        "big_pct_400": 94.3,
-        "max_gain_60d": 52.71,
-        "pullback_from_60d_high_pct": -1.12,
-        "vol_20d_avg": 3420.0,
-        "since_entry_pct": -3.96
+        "week_chg_pct": 5.42,
+        "big_pct_1000": 63.99,
+        "big_pct_400": 70.74,
+        "max_gain_60d": 54.89,
+        "pullback_from_60d_high_pct": -6.56,
+        "vol_20d_avg": 11509.0,
+        "since_entry_pct": 1.88
       },
       "source_count": 1,
       "pattern_state": "先觀察",
@@ -738,61 +616,13 @@
       "score_model": "pattern_score_only_v1"
     },
     {
-      "stock_id": "2851",
-      "name": "中再保",
-      "industry": "金融",
-      "market": "",
-      "close": 48.7,
-      "entry_price": 46.1,
-      "current_price": 48.7,
-      "sources": [
-        "chips"
-      ],
-      "tags": [
-        "持續成長"
-      ],
-      "metrics": {
-        "market_cap": 105.1,
-        "bbw": 10.77,
-        "week_chg_pct": 14.72,
-        "big_pct_1000": 67.56,
-        "big_pct_400": 72.91,
-        "deviation": 7.44,
-        "vol_20d_avg": 5079.0
-      },
-      "source_count": 1,
-      "pattern_state": "先觀察",
-      "pattern_score": 47.8,
-      "pattern_subs": {
-        "結構": 22,
-        "型態": 19.8,
-        "量價": 0,
-        "位置": 2,
-        "籌碼": 4
-      },
-      "pattern_tags": [
-        "均線多頭",
-        "W底突破頸線",
-        "大戶上升"
-      ],
-      "patterns": [
-        "w_bottom_breakout"
-      ],
-      "key_level": 45.8,
-      "invalidation": 44.43,
-      "pattern_confidence": 0.9,
-      "focus_candidate": false,
-      "score": 47.8,
-      "score_model": "pattern_score_only_v1"
-    },
-    {
       "stock_id": "2027",
       "name": "大成鋼",
       "industry": "鋼鐵",
       "market": "",
-      "close": 47.45,
+      "close": 47.0,
       "entry_price": 46.85,
-      "current_price": 47.45,
+      "current_price": 47.0,
       "sources": [
         "chips"
       ],
@@ -802,7 +632,7 @@
       "metrics": {
         "market_cap": 566.3,
         "bbw": 10.11,
-        "week_chg_pct": 0.42,
+        "week_chg_pct": 0.21,
         "big_pct_1000": 75.59,
         "big_pct_400": 80.0,
         "deviation": 1.91,
@@ -831,13 +661,13 @@
       "score_model": "pattern_score_only_v1"
     },
     {
-      "stock_id": "9933",
-      "name": "中鼎",
-      "industry": "其他",
+      "stock_id": "8415",
+      "name": "大國鋼",
+      "industry": "櫃鋼鐵",
       "market": "",
-      "close": 58.0,
-      "entry_price": 58.4,
-      "current_price": 58.0,
+      "close": 49.2,
+      "entry_price": 53.0,
+      "current_price": 49.2,
       "sources": [
         "big_holder_trend"
       ],
@@ -845,19 +675,19 @@
         "400張4週連增"
       ],
       "metrics": {
-        "week_chg_pct": 5.42,
-        "big_pct_1000": 63.99,
-        "big_pct_400": 70.74,
-        "max_gain_60d": 54.89,
-        "pullback_from_60d_high_pct": -6.56,
-        "vol_20d_avg": 11509.0,
-        "since_entry_pct": -0.68
+        "week_chg_pct": -1.12,
+        "big_pct_1000": 90.67,
+        "big_pct_400": 94.3,
+        "max_gain_60d": 52.71,
+        "pullback_from_60d_high_pct": -1.12,
+        "vol_20d_avg": 3420.0,
+        "since_entry_pct": -7.17
       },
       "source_count": 1,
       "pattern_state": "先觀察",
-      "pattern_score": 45.0,
+      "pattern_score": 42.0,
       "pattern_subs": {
-        "結構": 22,
+        "結構": 19,
         "型態": 0.0,
         "量價": 10,
         "位置": 9,
@@ -873,25 +703,122 @@
       "invalidation": null,
       "pattern_confidence": 1.0,
       "focus_candidate": false,
-      "score": 45.0,
+      "score": 42.0,
+      "score_model": "pattern_score_only_v1"
+    },
+    {
+      "stock_id": "2049",
+      "name": "上銀",
+      "industry": "電機",
+      "market": "",
+      "close": 396.5,
+      "entry_price": 394.5,
+      "current_price": 396.5,
+      "sources": [
+        "big_holder_trend"
+      ],
+      "tags": [
+        "千張單週激增",
+        "400張單週激增"
+      ],
+      "metrics": {
+        "week_chg_pct": 23.09,
+        "big_pct_1000": 61.63,
+        "big_pct_400": 72.1,
+        "max_gain_60d": 69.48,
+        "pullback_from_60d_high_pct": -4.01,
+        "vol_20d_avg": 10488.0,
+        "since_entry_pct": 0.51
+      },
+      "source_count": 1,
+      "pattern_state": "先觀察",
+      "pattern_score": 41.0,
+      "pattern_subs": {
+        "結構": 27,
+        "型態": 0.0,
+        "量價": 5,
+        "位置": 5,
+        "籌碼": 4
+      },
+      "pattern_tags": [
+        "均線多頭",
+        "大戶上升"
+      ],
+      "patterns": [],
+      "key_level": null,
+      "invalidation": null,
+      "pattern_confidence": 1.0,
+      "focus_candidate": false,
+      "score": 41.0,
+      "score_model": "pattern_score_only_v1"
+    },
+    {
+      "stock_id": "6221",
+      "name": "晉泰",
+      "industry": "櫃資服",
+      "market": "",
+      "close": 46.8,
+      "entry_price": 41.7,
+      "current_price": 46.8,
+      "sources": [
+        "big_holder_trend"
+      ],
+      "tags": [
+        "千張4週連增"
+      ],
+      "metrics": {
+        "week_chg_pct": -17.75,
+        "big_pct_1000": 73.75,
+        "big_pct_400": 75.98,
+        "max_gain_60d": 70.99,
+        "pullback_from_60d_high_pct": -17.75,
+        "vol_20d_avg": 8808.0,
+        "since_entry_pct": 12.23
+      },
+      "source_count": 1,
+      "pattern_state": "先觀察",
+      "pattern_score": 41.0,
+      "pattern_subs": {
+        "結構": 27,
+        "型態": 0.0,
+        "量價": 5,
+        "位置": 5,
+        "籌碼": 4
+      },
+      "pattern_tags": [
+        "均線多頭",
+        "大戶上升"
+      ],
+      "patterns": [],
+      "key_level": null,
+      "invalidation": null,
+      "pattern_confidence": 1.0,
+      "focus_candidate": false,
+      "score": 41.0,
       "score_model": "pattern_score_only_v1"
     },
     {
       "stock_id": "2464",
       "name": "盟立",
       "industry": "他電",
-      "market": "",
-      "close": 203.5,
+      "market": "TWSE",
+      "close": 207.5,
       "entry_price": 188.5,
-      "current_price": 203.5,
+      "current_price": 207.5,
       "sources": [
-        "big_holder_trend"
+        "big_holder_trend",
+        "right_top"
       ],
       "tags": [
         "千張4週連增",
         "400張4週連增",
         "千張單週激增",
-        "400張單週激增"
+        "400張單週激增",
+        "價格突破",
+        "60日新高",
+        "EMA多頭",
+        "千張大戶連增",
+        "400張同步"
       ],
       "metrics": {
         "week_chg_pct": 4.43,
@@ -899,18 +826,34 @@
         "big_pct_400": 47.76,
         "max_gain_60d": 68.94,
         "pullback_from_60d_high_pct": -5.04,
-        "vol_20d_avg": 24354.0,
-        "since_entry_pct": 7.96
+        "vol_20d_avg": 34743.6,
+        "since_entry_pct": 10.08,
+        "price_vol_ratio": 1.6,
+        "vol_ratio": 3.6,
+        "change_pct": 10.08,
+        "breakout_key_level": 203.5,
+        "breakout_distance_pct": 1.97
       },
-      "source_count": 1,
+      "breakout_stage": "confirmed_breakout",
+      "breakout_stage_label": "突破確認",
+      "breakout_key_level": 203.5,
+      "breakout_distance_pct": 1.97,
+      "signal_types": [
+        "price"
+      ],
+      "is_pre_breakout": false,
+      "is_consolidation_breakout": false,
+      "is_momentum_breakout": false,
+      "is_price_breakout": true,
+      "source_count": 2,
       "pattern_state": "先觀察",
-      "pattern_score": 44.4,
+      "pattern_score": 40.4,
       "pattern_subs": {
         "結構": 27,
         "型態": 8.4,
         "量價": 0,
-        "位置": 5,
-        "籌碼": 4
+        "位置": 0,
+        "籌碼": 5
       },
       "pattern_tags": [
         "均線多頭",
@@ -924,7 +867,7 @@
       "invalidation": null,
       "pattern_confidence": 0.6,
       "focus_candidate": false,
-      "score": 44.4,
+      "score": 40.4,
       "score_model": "pattern_score_only_v1"
     },
     {
@@ -932,9 +875,9 @@
       "name": "驊宏資",
       "industry": "櫃資服",
       "market": "",
-      "close": 43.0,
+      "close": 45.0,
       "entry_price": 42.7,
-      "current_price": 43.0,
+      "current_price": 45.0,
       "sources": [
         "big_holder_trend"
       ],
@@ -948,7 +891,7 @@
         "max_gain_60d": 76.03,
         "pullback_from_60d_high_pct": -33.18,
         "vol_20d_avg": 13572.0,
-        "since_entry_pct": 0.7
+        "since_entry_pct": 5.39
       },
       "source_count": 1,
       "pattern_state": "先觀察",
@@ -977,9 +920,9 @@
       "name": "上海商銀",
       "industry": "金融",
       "market": "",
-      "close": 49.1,
+      "close": 49.0,
       "entry_price": 49.55,
-      "current_price": 49.1,
+      "current_price": 49.0,
       "sources": [
         "big_holder_trend"
       ],
@@ -993,7 +936,7 @@
         "max_gain_60d": 14.46,
         "pullback_from_60d_high_pct": -10.56,
         "vol_20d_avg": 9068.0,
-        "since_entry_pct": -0.91
+        "since_entry_pct": -1.11
       },
       "source_count": 1,
       "pattern_state": "先觀察",
@@ -1018,62 +961,13 @@
       "score_model": "pattern_score_only_v1"
     },
     {
-      "stock_id": "4576",
-      "name": "大銀微系統",
-      "industry": "電機",
-      "market": "",
-      "close": 303.0,
-      "entry_price": 290.5,
-      "current_price": 303.0,
-      "sources": [
-        "big_holder_trend"
-      ],
-      "tags": [
-        "千張4週連增"
-      ],
-      "metrics": {
-        "week_chg_pct": 10.88,
-        "big_pct_1000": 64.86,
-        "big_pct_400": 73.15,
-        "max_gain_60d": 115.25,
-        "pullback_from_60d_high_pct": -8.5,
-        "vol_20d_avg": 7314.0,
-        "since_entry_pct": 4.3
-      },
-      "source_count": 1,
-      "pattern_state": "太遠不追",
-      "pattern_score": 60.8,
-      "pattern_subs": {
-        "結構": 27,
-        "型態": 19.8,
-        "量價": 5,
-        "位置": 5,
-        "籌碼": 4
-      },
-      "pattern_tags": [
-        "均線多頭",
-        "W底突破頸線",
-        "大戶上升",
-        "已延伸/過熱"
-      ],
-      "patterns": [
-        "w_bottom_breakout"
-      ],
-      "key_level": 256.0,
-      "invalidation": 248.32,
-      "pattern_confidence": 0.9,
-      "focus_candidate": false,
-      "score": 60.8,
-      "score_model": "pattern_score_only_v1"
-    },
-    {
       "stock_id": "7765",
       "name": "中華資安",
       "industry": "雲端",
       "market": "",
-      "close": 777.0,
+      "close": 854.0,
       "entry_price": 688.0,
-      "current_price": 777.0,
+      "current_price": 854.0,
       "sources": [
         "big_holder_trend"
       ],
@@ -1087,7 +981,7 @@
         "max_gain_60d": 200.44,
         "pullback_from_60d_high_pct": 0.0,
         "vol_20d_avg": 11888.0,
-        "since_entry_pct": 12.94
+        "since_entry_pct": 24.13
       },
       "source_count": 1,
       "pattern_state": "太遠不追",
@@ -1116,35 +1010,36 @@
       "score_model": "pattern_score_only_v1"
     },
     {
-      "stock_id": "6690",
-      "name": "安碁資訊",
-      "industry": "資訊服務業",
-      "market": "TPEX",
-      "close": 409.0,
-      "entry_price": 409.0,
-      "current_price": 409.0,
+      "stock_id": "3022",
+      "name": "威強電",
+      "industry": "電子工業",
+      "market": "TWSE",
+      "close": 111.0,
+      "entry_price": 111.0,
+      "current_price": 111.0,
       "sources": [
         "right_top"
       ],
       "tags": [
         "價格突破",
         "60日新高",
-        "EMA多頭"
+        "EMA多頭",
+        "400張同步"
       ],
       "metrics": {
-        "vol_20d_avg": 5109.4,
-        "price_vol_ratio": 1.5,
-        "vol_ratio": 2.6,
-        "change_pct": 8.78,
-        "big_pct_1000": 55.39,
-        "big_pct_400": 58.29,
-        "breakout_key_level": 396.0,
-        "breakout_distance_pct": 3.28
+        "vol_20d_avg": 4537.2,
+        "price_vol_ratio": 1.6,
+        "vol_ratio": 4.0,
+        "change_pct": 17.83,
+        "big_pct_1000": 59.2,
+        "big_pct_400": 65.51,
+        "breakout_key_level": 102.5,
+        "breakout_distance_pct": 8.29
       },
       "breakout_stage": "confirmed_breakout",
       "breakout_stage_label": "突破確認",
-      "breakout_key_level": 396.0,
-      "breakout_distance_pct": 3.28,
+      "breakout_key_level": 102.5,
+      "breakout_distance_pct": 8.29,
       "signal_types": [
         "price"
       ],
@@ -1154,12 +1049,12 @@
       "is_price_breakout": true,
       "source_count": 1,
       "pattern_state": "太遠不追",
-      "pattern_score": 56.8,
+      "pattern_score": 54.8,
       "pattern_subs": {
         "結構": 27,
         "型態": 19.8,
-        "量價": 5,
-        "位置": 5,
+        "量價": 6,
+        "位置": 2,
         "籌碼": 0
       },
       "pattern_tags": [
@@ -1170,73 +1065,60 @@
       "patterns": [
         "w_bottom_breakout"
       ],
-      "key_level": 327.5,
-      "invalidation": 317.68,
+      "key_level": 82.0,
+      "invalidation": 79.54,
       "pattern_confidence": 0.9,
       "focus_candidate": false,
-      "score": 56.8,
+      "score": 54.8,
       "score_model": "pattern_score_only_v1"
     },
     {
-      "stock_id": "8234",
-      "name": "新漢",
-      "industry": "電腦及週邊設備業",
-      "market": "TPEX",
-      "close": 83.3,
-      "entry_price": 83.3,
-      "current_price": 83.3,
+      "stock_id": "4576",
+      "name": "大銀微系統",
+      "industry": "電機",
+      "market": "",
+      "close": 317.5,
+      "entry_price": 290.5,
+      "current_price": 317.5,
       "sources": [
-        "right_top"
+        "big_holder_trend"
       ],
       "tags": [
-        "價格突破",
-        "60日新高",
-        "EMA多頭"
+        "千張4週連增"
       ],
       "metrics": {
-        "vol_20d_avg": 8022.4,
-        "price_vol_ratio": 1.4,
-        "vol_ratio": 3.9,
-        "change_pct": 0.36,
-        "big_pct_1000": 49.18,
-        "big_pct_400": 57.05,
-        "breakout_key_level": 83.1,
-        "breakout_distance_pct": 0.24
+        "week_chg_pct": 10.88,
+        "big_pct_1000": 64.86,
+        "big_pct_400": 73.15,
+        "max_gain_60d": 115.25,
+        "pullback_from_60d_high_pct": -8.5,
+        "vol_20d_avg": 7314.0,
+        "since_entry_pct": 9.29
       },
-      "breakout_stage": "confirmed_breakout",
-      "breakout_stage_label": "突破確認",
-      "breakout_key_level": 83.1,
-      "breakout_distance_pct": 0.24,
-      "signal_types": [
-        "price"
-      ],
-      "is_pre_breakout": false,
-      "is_consolidation_breakout": false,
-      "is_momentum_breakout": false,
-      "is_price_breakout": true,
       "source_count": 1,
       "pattern_state": "太遠不追",
-      "pattern_score": 56.8,
+      "pattern_score": 50.4,
       "pattern_subs": {
         "結構": 27,
-        "型態": 19.8,
-        "量價": 5,
+        "型態": 8.4,
+        "量價": 6,
         "位置": 5,
-        "籌碼": 0
+        "籌碼": 4
       },
       "pattern_tags": [
         "均線多頭",
-        "W底突破頸線",
+        "箱頂整理",
+        "大戶上升",
         "已延伸/過熱"
       ],
       "patterns": [
-        "w_bottom_breakout"
+        "box_near_top"
       ],
-      "key_level": 69.0,
-      "invalidation": 66.93,
-      "pattern_confidence": 0.9,
+      "key_level": 321.0,
+      "invalidation": null,
+      "pattern_confidence": 0.6,
       "focus_candidate": false,
-      "score": 56.8,
+      "score": 50.4,
       "score_model": "pattern_score_only_v1"
     },
     {
@@ -1244,9 +1126,9 @@
       "name": "合勤控",
       "industry": "通信",
       "market": "TWSE",
-      "close": 58.8,
+      "close": 57.3,
       "entry_price": 54.7,
-      "current_price": 58.8,
+      "current_price": 57.3,
       "sources": [
         "big_holder_trend",
         "right_top"
@@ -1254,9 +1136,9 @@
       "tags": [
         "千張單週激增",
         "400張單週激增",
-        "價格突破",
-        "60日新高",
-        "EMA多頭"
+        "準突破",
+        "接近60日高",
+        "量能升溫"
       ],
       "metrics": {
         "week_chg_pct": 14.92,
@@ -1264,49 +1146,51 @@
         "big_pct_400": 66.41,
         "max_gain_60d": 77.46,
         "pullback_from_60d_high_pct": -2.15,
-        "vol_20d_avg": 30732.8,
-        "since_entry_pct": 7.5,
-        "price_vol_ratio": 1.6,
-        "vol_ratio": 3.8,
-        "change_pct": 7.5,
-        "breakout_key_level": 56.0,
-        "breakout_distance_pct": 5.0
+        "vol_20d_avg": 33683.3,
+        "since_entry_pct": 4.75,
+        "price_vol_ratio": 1.4,
+        "vol_ratio": 5.6,
+        "change_pct": 4.75,
+        "breakout_key_level": 58.8,
+        "breakout_distance_pct": -2.55,
+        "pre_breakout_key_level": 58.8,
+        "pre_breakout_distance_pct": -2.55
       },
-      "breakout_stage": "confirmed_breakout",
-      "breakout_stage_label": "突破確認",
-      "breakout_key_level": 56.0,
-      "breakout_distance_pct": 5.0,
+      "breakout_stage": "pre_breakout",
+      "breakout_stage_label": "準突破",
+      "breakout_key_level": 58.8,
+      "breakout_distance_pct": -2.55,
       "signal_types": [
-        "price"
+        "pre_price"
       ],
-      "is_pre_breakout": false,
+      "is_pre_breakout": true,
       "is_consolidation_breakout": false,
       "is_momentum_breakout": false,
-      "is_price_breakout": true,
+      "is_price_breakout": false,
       "source_count": 2,
       "pattern_state": "太遠不追",
-      "pattern_score": 55.8,
+      "pattern_score": 43.4,
       "pattern_subs": {
-        "結構": 22,
-        "型態": 19.8,
-        "量價": 6,
+        "結構": 27,
+        "型態": 8.4,
+        "量價": 0,
         "位置": 3,
         "籌碼": 5
       },
       "pattern_tags": [
         "均線多頭",
-        "W底突破頸線",
+        "箱頂整理",
         "大戶上升",
         "已延伸/過熱"
       ],
       "patterns": [
-        "w_bottom_breakout"
+        "box_near_top"
       ],
-      "key_level": 38.5,
-      "invalidation": 37.34,
-      "pattern_confidence": 0.9,
+      "key_level": 57.7,
+      "invalidation": null,
+      "pattern_confidence": 0.6,
       "focus_candidate": false,
-      "score": 55.8,
+      "score": 43.4,
       "score_model": "pattern_score_only_v1"
     },
     {
@@ -1314,9 +1198,9 @@
       "name": "立端",
       "industry": "通信網路業",
       "market": "TPEX",
-      "close": 165.5,
-      "entry_price": 165.5,
-      "current_price": 165.5,
+      "close": 166.0,
+      "entry_price": 166.0,
+      "current_price": 166.0,
       "sources": [
         "right_top"
       ],
@@ -1326,19 +1210,19 @@
         "EMA多頭"
       ],
       "metrics": {
-        "vol_20d_avg": 15799.0,
-        "price_vol_ratio": 1.8,
-        "vol_ratio": 5.5,
-        "change_pct": 11.07,
+        "vol_20d_avg": 17040.5,
+        "price_vol_ratio": 1.6,
+        "vol_ratio": 7.1,
+        "change_pct": 11.41,
         "big_pct_1000": 49.53,
         "big_pct_400": 56.89,
         "breakout_key_level": 165.5,
-        "breakout_distance_pct": 0.0
+        "breakout_distance_pct": 0.3
       },
       "breakout_stage": "confirmed_breakout",
       "breakout_stage_label": "突破確認",
       "breakout_key_level": 165.5,
-      "breakout_distance_pct": 0.0,
+      "breakout_distance_pct": 0.3,
       "signal_types": [
         "price"
       ],
@@ -1348,11 +1232,11 @@
       "is_price_breakout": true,
       "source_count": 1,
       "pattern_state": "太遠不追",
-      "pattern_score": 39.4,
+      "pattern_score": 38.4,
       "pattern_subs": {
-        "結構": 22,
+        "結構": 27,
         "型態": 8.4,
-        "量價": 6,
+        "量價": 0,
         "位置": 3,
         "籌碼": 0
       },
@@ -1368,7 +1252,7 @@
       "invalidation": null,
       "pattern_confidence": 0.6,
       "focus_candidate": false,
-      "score": 39.4,
+      "score": 38.4,
       "score_model": "pattern_score_only_v1"
     },
     {
@@ -1376,9 +1260,9 @@
       "name": "廣積",
       "industry": "櫃電腦",
       "market": "TPEX",
-      "close": 78.0,
+      "close": 76.2,
       "entry_price": 69.0,
-      "current_price": 78.0,
+      "current_price": 76.2,
       "sources": [
         "big_holder_trend",
         "right_top"
@@ -1397,20 +1281,20 @@
         "big_pct_400": 48.33,
         "max_gain_60d": 59.26,
         "pullback_from_60d_high_pct": -6.12,
-        "vol_20d_avg": 8692.0,
-        "since_entry_pct": 13.04,
-        "price_vol_ratio": 2.0,
-        "vol_ratio": 4.4,
-        "change_pct": 13.04,
+        "vol_20d_avg": 9335.7,
+        "since_entry_pct": 10.43,
+        "price_vol_ratio": 1.9,
+        "vol_ratio": 5.3,
+        "change_pct": 10.43,
         "breakout_key_level": 78.5,
-        "breakout_distance_pct": -0.64,
+        "breakout_distance_pct": -2.93,
         "pre_breakout_key_level": 78.5,
-        "pre_breakout_distance_pct": -0.64
+        "pre_breakout_distance_pct": -2.93
       },
       "breakout_stage": "pre_breakout",
       "breakout_stage_label": "準突破",
       "breakout_key_level": 78.5,
-      "breakout_distance_pct": -0.64,
+      "breakout_distance_pct": -2.93,
       "signal_types": [
         "pre_price"
       ],
@@ -1420,12 +1304,12 @@
       "is_price_breakout": false,
       "source_count": 2,
       "pattern_state": "太遠不追",
-      "pattern_score": 35.0,
+      "pattern_score": 37.0,
       "pattern_subs": {
         "結構": 22,
         "型態": 0.0,
         "量價": 5,
-        "位置": 3,
+        "位置": 5,
         "籌碼": 5
       },
       "pattern_tags": [
@@ -1438,7 +1322,7 @@
       "invalidation": null,
       "pattern_confidence": 1.0,
       "focus_candidate": false,
-      "score": 35.0,
+      "score": 37.0,
       "score_model": "pattern_score_only_v1"
     },
     {
@@ -1446,9 +1330,9 @@
       "name": "瑞昱",
       "industry": "半導體業",
       "market": "TWSE",
-      "close": 917.0,
-      "entry_price": 917.0,
-      "current_price": 917.0,
+      "close": 959.0,
+      "entry_price": 959.0,
+      "current_price": 959.0,
       "sources": [
         "right_top"
       ],
@@ -1458,19 +1342,19 @@
         "EMA多頭"
       ],
       "metrics": {
-        "vol_20d_avg": 6708.9,
+        "vol_20d_avg": 7143.8,
         "price_vol_ratio": 1.4,
-        "vol_ratio": 1.8,
-        "change_pct": 10.48,
+        "vol_ratio": 2.5,
+        "change_pct": 15.54,
         "big_pct_1000": 58.6,
         "big_pct_400": 74.69,
-        "breakout_key_level": 910.0,
-        "breakout_distance_pct": 0.77
+        "breakout_key_level": 917.0,
+        "breakout_distance_pct": 4.58
       },
       "breakout_stage": "confirmed_breakout",
       "breakout_stage_label": "突破確認",
-      "breakout_key_level": 910.0,
-      "breakout_distance_pct": 0.77,
+      "breakout_key_level": 917.0,
+      "breakout_distance_pct": 4.58,
       "signal_types": [
         "price"
       ],
@@ -1480,12 +1364,12 @@
       "is_price_breakout": true,
       "source_count": 1,
       "pattern_state": "太遠不追",
-      "pattern_score": 30.0,
+      "pattern_score": 29.0,
       "pattern_subs": {
         "結構": 22,
         "型態": 0.0,
         "量價": 5,
-        "位置": 3,
+        "位置": 2,
         "籌碼": 0
       },
       "pattern_tags": [
@@ -1497,7 +1381,7 @@
       "invalidation": null,
       "pattern_confidence": 1.0,
       "focus_candidate": false,
-      "score": 30.0,
+      "score": 29.0,
       "score_model": "pattern_score_only_v1"
     }
   ],
